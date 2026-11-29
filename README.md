@@ -84,6 +84,10 @@
 
 <!-- AF-END -->
 
+## Artificial Intelligence
+
+- [Destiny](https://nandai.org) - Native Swift 6 and Metal 3 macOS workstation with zero-login local AI (Destiny Swift), sovereign market analytics, SEO auditing, static site publishing, and zero-upload verification tools. 🍎
+
 ## Audio
 
 - [FXSound](https://fxsound.com) - Boost sound quality, volume, and bass. Has a beautiful modern UI. 🪟 🟢 ⭐

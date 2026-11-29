@@ -635,6 +635,7 @@
 - [wmWebStack](https://webstack.wikimint.com) - Local server stack with one-click live publishing and remote device access. 🪟
 - [Remmina](https://remmina.org) - Remote access screen and file sharing to your desktop. 🐧
 - [RemSupp](https://remsupp.com) - Simple remote desktop. 🪟 🍎 🐧
+- [paneshare](https://nexobe.github.io/paneshare/) - Share individual macOS windows between Macs as native windows. 🍎 [🟢](https://github.com/nexobe/paneshare)
 
 ## Video
 

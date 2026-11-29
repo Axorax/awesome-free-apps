@@ -133,6 +133,7 @@
 - [Telegram](https://telegram.org) - Cloud-based messaging with large group support and file sharing. 🤖 🍎
 - [WhatsApp](https://www.whatsapp.com) - End-to-end encrypted messaging with voice and video calls. 🤖 🍎
 - [Element](https://element.io) - Secure messaging with Matrix protocol and decentralized features. 🤖 🍎 🟢
+- [Null Messenger](https://gitlab.com/YKupriyanov/NullMessenger) - Decentralized zero-storage RAM-only messenger over the BitTorrent DHT swarm with 20-second message incineration and a built-in OpenGL keyboard. 🤖 [🟢](https://gitlab.com/YKupriyanov/NullMessenger)
 
 ### Email Clients
 

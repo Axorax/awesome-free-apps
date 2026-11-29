@@ -128,6 +128,7 @@
 
 ### Music Production
 
+- [RapVideo AI Rap Maker](https://rapvideo.si/rap-duo-name-generator) - Free web toolkit for rap duo names, AI rap beats, and music video creation.
 - [LMMS](https://lmms.io) - DAW for creating music with virtual instruments and MIDI support. 🪟 🍎 🐧 🟢 ⭐
 - [Ardour](https://ardour.org) - DAW for recording, editing, and mixing audio with professional features. 🪟 🍎 🐧
 - [Cakewalk](https://bandlab.com/products/cakewalk) - Full-featured DAW for music recording and editing by BandLab. 🪟

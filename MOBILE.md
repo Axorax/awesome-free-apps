@@ -375,6 +375,7 @@
 ## Utility
 
 - [AI Dictation](https://aidictation.com) - Voice-to-text through an iOS keyboard or Android floating microphone, with offline recognition on supported devices and optional cloud transcription and cleanup. 🤖 🍎 [🟢](https://github.com/writingmate/aidictation)
+- [ReNotify](https://re-notify.com) - Notification history that keeps every notification, including dismissed ones, resends any of them with its original time, and adds reminders and hide or silence rules. 🤖 [🟢](https://github.com/Bahoz420/ReNotify-App-OpenSource)
 
 ### Clipboard Management
 

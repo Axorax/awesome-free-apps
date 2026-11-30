@@ -415,6 +415,7 @@
 - [Recurred](https://gozman.space/apps/recurred) - Subscription and recurring payment tracker with local storage and iCloud sync. No account required. 🍎
 - [Posnic](https://www.posnic.com/) - Offline-first POS and billing software for retail shops and restaurants. 🪟 🍎 🐧 [🟢](https://github.com/Posnic/POS)
 - [Tape](https://github.com/Yvsleyen00941/Tape) - Stock ticker in the empty corner beside the macOS Dock. 🍎 [🟢](https://github.com/Yvsleyen00941/Tape)
+- [cashflow13](https://cashflow13.hanzilla.co) - Zero-dependency offline CLI for 13-week direct cash flow rollforwards, ABL borrowing base certificates, bank debt covenants, and cash conversion cycle modeling. 🪟 🍎 🐧 [🟢](https://github.com/hanzili/cashflow-13week-abl-bbc-cli)
 
 ## Note Taking
 

@@ -635,6 +635,7 @@
 - [wmWebStack](https://webstack.wikimint.com) - Local server stack with one-click live publishing and remote device access. 🪟
 - [Remmina](https://remmina.org) - Remote access screen and file sharing to your desktop. 🐧
 - [RemSupp](https://remsupp.com) - Simple remote desktop. 🪟 🍎 🐧
+- [LanBridge](https://lanbridge.cc) - Cross-platform remote desktop with browser-based client access, file transfer, and approval-gated AI troubleshooting. 🪟 🍎
 
 ## Video
 

@@ -317,6 +317,7 @@
 - [AnyDesk](https://anydesk.com) - Fast remote desktop app with low latency. 🤖 🍎
 - [Chrome Remote Desktop](https://remotedesktop.google.com) - Securely access your desktop from mobile. 🤖 🍎
 - [Splashtop Personal](https://www.splashtop.com/personal) - Stream your desktop to mobile devices with high quality. 🤖 🍎
+- [DeepLink Remote](https://deeplinkai.cloud) - Remote-control software for your own computers, including a remote terminal, with no VPN or port forwarding. 🤖
 
 ## Video
 

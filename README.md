@@ -834,6 +834,7 @@
 - [Revo Uninstaller](https://www.revouninstaller.com/revo-uninstaller-free-download) - Advanced uninstaller to remove programs and residual files with free tier. 🪟
 - [PureMac](https://github.com/momenbasel/PureMac) - macOS app manager and system cleaner for uninstalling apps, removing orphaned files, and cleaning caches. 🍎 🟢
 - [Dusty](https://github.com/yagcioglutoprak/dusty) - macOS menu bar cleaner for reclaiming space from safe caches, logs, and developer artifacts. 🍎 🟢
+- [Fresher](https://getfresher.app) - macOS disk cleaner for developers that explains every category with a danger level, uninstalls apps with their leftovers, and moves removals to the Trash. 🍎 [🟢](https://github.com/AlexSergey/fresher)
 
 ### Screenshot
 

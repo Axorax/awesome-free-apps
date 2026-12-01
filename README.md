@@ -635,6 +635,7 @@
 - [wmWebStack](https://webstack.wikimint.com) - Local server stack with one-click live publishing and remote device access. 🪟
 - [Remmina](https://remmina.org) - Remote access screen and file sharing to your desktop. 🐧
 - [RemSupp](https://remsupp.com) - Simple remote desktop. 🪟 🍎 🐧
+- [DeepLink Remote](https://deeplinkai.cloud) - Remote-control software for your own computers, including a remote terminal, with no VPN or port forwarding. 🪟 🍎 🐧
 
 ## Video
 

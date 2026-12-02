@@ -652,6 +652,7 @@
 - [Olive Video Editor](https://olivevideoeditor.org) - Non-linear video editor with powerful features and an intuitive interface. 🪟 🍎 🐧 [🟢](https://github.com/olive-editor/olive)
 - [Avidemux](https://avidemux.sourceforge.net) - Video editor designed for simple cutting, filtering and encoding tasks. 🪟 🍎 🐧 [🟢](https://github.com/mean00/avidemux2)
 - [lossless-cut](https://losslesscut.app) - Swiss army knife of lossless video/audio editing. 🪟 🍎 🐧 [🟢](https://github.com/mifi/lossless-cut)
+- [ZaoWu](https://github.com/wqe1212/zaowu) - Local-first desktop multi-agent video and creative studio with white-box .sop.json workflows, 3D camera pre-viz, and local FFmpeg 1080p export (BYOK). 🪟 [🟢](https://github.com/wqe1212/zaowu)
 
 ### Video Players
 

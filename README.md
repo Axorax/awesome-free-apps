@@ -607,6 +607,10 @@
 - [ProtonPass](https://proton.me/pass) - Free password manager with end-to-end encryption based in Switzerland. 🪟 🍎 🐧 [🟢](https://github.com/protonpass)
 - [Authier](https://www.authier.pm/) - Browser-based password manager with encrypted sync, TOTP, autofill, and trusted-device approval. 🪟 🍎 🐧 [🟢](https://github.com/authier-pm/authier)
 
+### Authenticators
+
+- [DeskAuth](https://keston.dev/deskauth) - Windows desktop two-factor authenticator with an AES-256-GCM encrypted local vault, Google Authenticator QR migration, and read-only email code extraction. 🪟 [🟢](https://github.com/Sundry007/google-authenticator-desktop)
+
 ### Ad & Tracker Blocking
 
 - [SaneHosts](https://sanehosts.com) - macOS hosts file manager for system-wide ad and tracker blocking. 🍎 [🟢](https://github.com/sane-apps/SaneHosts)

@@ -392,6 +392,7 @@
 
 - [Split Screen](https://play.google.com/store/apps/details?id=com.farmerbb.splitwindow) - Use two apps simultaneously in split-screen mode. 🤖
 - [Floating Apps](https://play.google.com/store/apps/details?id=com.lv.float.apps) - Open multiple apps as floating windows on the screen. 🤖
+- [Sol Next](https://github.com/chongyangzhang92-hub/Sol-Next) - Pocket productivity agent that runs up to 4 isolated 1080p background virtual phones on Android 10–17 for cross-app tasks and mobile games. 🤖
 
 ### File Management
 

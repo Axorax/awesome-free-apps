@@ -273,6 +273,7 @@
 - [iDownloader](https://apps.apple.com/us/app/idownloader-pro/id657087236) - Download manager with browser integration and video support. 🍎
 - [MyJDownloader](https://my.jdownloader.org) - Remotely manage downloads from your desktop JDownloader. 🤖 🍎
 - [FluxDown](https://fluxdown.zerx.dev) - Multi-protocol download manager with IDM-style dynamic segmentation, covering HTTP, FTP, BitTorrent, eD2K, HLS and DASH. 🤖 [🟢](https://github.com/zerx-lab/FluxDown)
+- [Maglev](https://harshdayal.dev/maglev) - Free, open-source Android download manager for normal links, web videos and torrents, with a built-in ad-blocking browser, torrent search and subtitles. 🤖 [🟢](https://github.com/Kaos599/Maglev)
 
 ## Graphics Tools
 

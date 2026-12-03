@@ -274,6 +274,10 @@
 - [MyJDownloader](https://my.jdownloader.org) - Remotely manage downloads from your desktop JDownloader. 🤖 🍎
 - [FluxDown](https://fluxdown.zerx.dev) - Multi-protocol download manager with IDM-style dynamic segmentation, covering HTTP, FTP, BitTorrent, eD2K, HLS and DASH. 🤖 [🟢](https://github.com/zerx-lab/FluxDown)
 
+## Games
+
+- [Star Against the Dark](https://play.google.com/store/apps/details?id=ai.antgames.staragainstthedark) - Space survivor-like roguelite featuring wave combat, ship upgrades, and endless runs on Android. 🤖
+
 ## Graphics Tools
 
 - [Canva](https://www.canva.com) - Easy-to-use graphic design app with templates and editing tools. 🤖 🍎

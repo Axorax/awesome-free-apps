@@ -359,6 +359,8 @@
 
 ## Documents
 
+- [PDFCraft](https://usepdfcraft.xyz/) - 100% client-side in-browser PDF compressor, Aadhaar/PAN PII masker, vector signer, and converter with zero cloud uploads. [🟢](https://github.com/Vishnu-cod/pdf-craft)
+
 - [CDisplayEx](https://www.cdisplayex.com) - Lightweight comic book reader (.cbr, .cbz, .pdf, manga). 🪟
 - [InvoiceFlowAI](https://www.orz.md/invoice-downloader/) - Collects PDF, OFD, and XML invoices from QQ or 163 email, uses OCR to classify them, and exports Excel summaries for review. 🪟 🍎 [🟢](https://github.com/EthanYoQ/Invoice-Downloader)
 

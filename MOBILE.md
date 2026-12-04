@@ -265,6 +265,7 @@
 
 - [BeeCount](https://github.com/TNT-Likely/BeeCount/blob/main/README_EN.md) - Privacy-first cross-platform expense tracker with self-hostable cloud sync (BeeCount Cloud, iCloud, Supabase, WebDAV, S3) and offline-first design. 🤖 🍎
 - [Recurred](https://gozman.space/apps/recurred) - Subscription and recurring payment tracker for iPhone and iPad with local storage and iCloud sync. No account required. 🍎
+- [Billsmith](https://billsmith.app/invoice-app/) - Quote and invoice maker for tradespeople with PDF quotes and invoices, UK VAT and CIS, US sales tax and overdue reminders. Unlimited quotes and 5 invoices are free, Pro is a paid upgrade. 🍎
 
 ## Download Managers
 

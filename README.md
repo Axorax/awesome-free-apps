@@ -236,6 +236,7 @@
 - [Variety](https://github.com/varietywalls/variety) - Wallpaper changer with features for downloading and managing wallpapers. 🐧 🟢
 - [WinDynamicDesktop](https://github.com/t1m0thyj/WinDynamicDesktop) - Port of macOS Mojave Dynamic Desktop feature to Windows. 🪟 🟢
 - [Sucrose](https://github.com/Taiizor/Sucrose) - Versatile wallpaper engine bringing life to your desktop with a wide range of interactive themes. 🪟 🟢
+- [Frostline](https://yorben.me/frostline/) - Snow that piles up on top of your windows, with a little red snowplow that comes by to clear it. 🪟 🍎 [🟢](https://github.com/Yvsleyen00941/Frostline)
 
 ## Data Management
 

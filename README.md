@@ -390,6 +390,10 @@
 - [Simple Comic](https://apps.apple.com/us/app/simple-comic/id1497435571?mt=12) - Reader for PDF, CBZ, and CBR formats. 🍎
 - [KOReader](https://koreader.rocks) - KOReader is a document viewer for E Ink devices. 🐧 [🟢](https://github.com/koreader/koreader)
 
+### Comics and Manga
+
+- [Fana Cumik](https://github.com/MasFana/FanaCumik-App) - Open-source manga and webtoon reader with paged and continuous long-strip modes, offline chapter downloads and reading history. 🪟 🐧 [🟢](https://github.com/MasFana/FanaCumik-App)
+
 ### PDF Tools
 
 - [Sumatra PDF](https://sumatrapdfreader.org/free-pdf-reader) - Fast, lightweight PDF reader. 🪟 [🟢](https://github.com/sumatrapdfreader/sumatrapdf) ⭐

@@ -158,6 +158,7 @@
 - [Mullvad Browser](https://mullvad.net/en/download/browser) - Privacy browser with Tor, anti-fingerprinting, and Mullvad VPN. 🪟 🍎 🐧 [🟢](https://github.com/mullvad/mullvad-browser)
 - [Vivaldi](https://vivaldi.com) - Customizable browser putting you in control. 🪟 🍎 🐧
 - [Zen Browser](https://zen-browser.app) - Beautifully designed, privacy-focused browser with custom mods. 🪟 🍎 🐧 [🟢](https://github.com/zen-browser/desktop)
+- [Donut Browser](https://donutbrowser.com) - Anti-detect browser with its own fingerprint, cookies and proxy for each profile, no account and no telemetry. 🪟 🍎 🐧 [🟢](https://github.com/donutbrowser/donutbrowser)
 
 ## Communication
 

@@ -229,6 +229,10 @@
 - [Lithium](https://play.google.com/store/apps/details?id=com.faultexception.reader) - Lightweight and ad-free eBook reader for EPUB files. 🤖
 - [Apple Books](https://www.apple.com/apple-books) - Manage and read eBooks with built-in audiobook features. 🍎
 
+### Comics and Manga
+
+- [Fana Cumik](https://app.fmo.qzz.io) - Open-source manga and webtoon reader with paged and continuous long-strip modes, offline chapter downloads and reading history. 🤖 [🟢](https://github.com/MasFana/FanaCumik-App)
+
 ### PDF Tools
 
 - [Adobe Acrobat Reader](https://www.adobe.com/acrobat/mobile-app.html) - View, annotate, and sign PDFs with advanced tools. 🤖 🍎

@@ -848,6 +848,7 @@
 - [Snipaste](https://snipaste.com) - Free, Customizable, Portable snipping tool.
 - [Keyty](https://keyty.app) - Keyboard and mouse visualizer that displays your keystrokes and clicks in real time for demos, recordings, and livestreams. 🍎 [🟢](https://github.com/keytyapp/Keyty)
 - [capkiku](https://capkiku.com) - Turn a selected screen region into editable Markdown with on-device Apple Vision OCR. 🍎
+- [StepCast](https://stepcast.meloza.app) - Auto-captures clicks into interactive HTML step guides, 2x loupe posters, auto-zoom WebM videos, and Markdown bug reports with local secret redaction. 🪟 🍎 [🟢](https://github.com/zhanghucheng/stepcast)
 
 ### Space Visualizer
 

@@ -392,7 +392,7 @@
 
 ### Comics and Manga
 
-- [Fana Cumik](https://github.com/MasFana/FanaCumik-App) - Open-source manga and webtoon reader with paged and continuous long-strip modes, offline chapter downloads and reading history. 🪟 🐧 [🟢](https://github.com/MasFana/FanaCumik-App)
+- [Fana Cumik](https://app.fmo.qzz.io) - Open-source manga and webtoon reader with paged and continuous long-strip modes, offline chapter downloads and reading history. 🪟 🐧 [🟢](https://github.com/MasFana/FanaCumik-App)
 
 ### PDF Tools
 

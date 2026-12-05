@@ -252,6 +252,7 @@
 - [Syncthing](https://github.com/syncthing/syncthing) - Continuous file synchronization for multiple computers. 🪟 🍎 🐧 🟢
 
 ### Data Recovery
+- [ReviveBasket](https://barbellsoft.com/revivebasket/) - Recovers files deleted from an emptied Recycle Bin with their original names and folders. 🪟
 - [ReviveUSB](https://barbellsoft.com/revive/) - Recovers files from failing or RAW USB drives by imaging the drive first, then repairs it. 🪟
 
 ## Developer Tools

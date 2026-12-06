@@ -864,3 +864,7 @@
 - [MiddleDrag](https://middledrag.app) - Three-finger trackpad gestures for middle-click and middle-drag on macOS. 🍎 [🟢](https://github.com/NullPointerDepressiveDisorder/MiddleDrag)
 - [LinearMouse](https://linearmouse.app) - Mouse and trackpad utility for pointer acceleration, scrolling, button mapping, and per-device settings. 🍎 [🟢](https://github.com/linearmouse/linearmouse)
 - [Mos](https://mos.caldis.me) - Mouse utility for smooth scrolling and independent scroll direction settings on macOS. 🍎 [🟢](https://github.com/Caldis/Mos)
+
+### Power Management
+
+- [Lidless](https://github.com/Yang-YTY123/screen-off-keep-awake) - Turns the laptop's internal display truly off (backlight off, not brightness set to 0) while keeping the machine awake and long-running jobs alive; any key wakes it and it never locks the screen. 🪟 🟢

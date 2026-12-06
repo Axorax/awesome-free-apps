@@ -415,6 +415,7 @@
 - [Recurred](https://gozman.space/apps/recurred) - Subscription and recurring payment tracker with local storage and iCloud sync. No account required. 🍎
 - [Posnic](https://www.posnic.com/) - Offline-first POS and billing software for retail shops and restaurants. 🪟 🍎 🐧 [🟢](https://github.com/Posnic/POS)
 - [Tape](https://github.com/Yvsleyen00941/Tape) - Stock ticker in the empty corner beside the macOS Dock. 🍎 [🟢](https://github.com/Yvsleyen00941/Tape)
+- [ScopeForge](https://scopeforge.app) - Offline-capable Scope of Work, quote, contract, NDA, and invoice studio with 150 templates and 24+ freelance tax, VAT, and currency calculators across 152 currencies. 🪟 🍎 🐧 [🟢](https://github.com/VaelNTN/scopeforge)
 
 ## Note Taking
 

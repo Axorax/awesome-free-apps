@@ -124,6 +124,7 @@
 - [Opera](https://www.opera.com/mobile) - Built-in ad blocker, VPN, and offline file sharing. 🤖 🍎
 - [Cromite](https://www.cromite.org) - Privacy-focused Chromium fork with ad-blocking and anti-tracking defaults. 🤖
 - [Microsoft Edge](https://www.microsoft.com/edge/mobile) - Cross-platform browser with sync, privacy controls, and AI-assisted tools. 🤖 🍎
+- [Sverk AI Browser](https://sverk.ai) - Privacy-focused browser (Chromium on Android, WebKit on iOS) with built-in ad blocker, page translator, and AI page chat. 🤖 🍎
 
 ## Communication
 

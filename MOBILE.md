@@ -133,6 +133,7 @@
 - [Telegram](https://telegram.org) - Cloud-based messaging with large group support and file sharing. 🤖 🍎
 - [WhatsApp](https://www.whatsapp.com) - End-to-end encrypted messaging with voice and video calls. 🤖 🍎
 - [Element](https://element.io) - Secure messaging with Matrix protocol and decentralized features. 🤖 🍎 🟢
+- [TG AI](https://tgapp.ai) - Telegram-compatible messenger with built-in AI chat assistant, summarization, translation, photo enhancement, and adaptive connectivity. 🤖 🍎
 
 ### Email Clients
 

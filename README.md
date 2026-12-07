@@ -170,6 +170,7 @@
 - [Slack](https://slack.com) - Collaboration hub for teams with messaging, file sharing, and integrations. 🪟 🍎 🐧
 - [Viber](https://viber.com) - Free messaging app with text, voice, video calls, and file sharing. 🪟 🍎 🐧
 - [Microsoft Teams](https://microsoft.com/en-us/microsoft-teams/group-chat-software) - Team communication platform with chat, file sharing, and video conferencing. 🪟 🍎 🐧
+- [TG AI](https://tgapp.ai) - Telegram-compatible messenger with adaptive connectivity, plus built-in AI chat assistant and photo tools on macOS. 🪟 🍎
 
 ### Email Clients
 

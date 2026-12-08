@@ -108,7 +108,7 @@
 - [Wavosaur](https://www.wavosaur.com) - Simple audio editor for recording, editing, and processing sound. 🪟
 - [echo99](https://www.echo99.app/) - Private call recorder with on-device transcription and speaker labels. 🍎
 - [akou](https://geiserx.github.io/akou/) - Call and meeting recorder with on-device transcription, speaker labels, timestamped notes, and an MCP server for terminal agents. 🍎 [🟢](https://github.com/GeiserX/akou)
-- [Stenografista](https://github.com/pantafive/stenografista) - Call recorder with on-device transcription, speaker labels, summaries from a local model, and an MCP server for AI agents. 🍎 🟢
+- [Stenografista](https://github.com/pantafive/stenografista) - Call recorder that transcribes, tells speakers apart and writes summaries on your Mac, with a local MCP server for AI assistants. 🍎 🟢
 
 ### DJ Software
 

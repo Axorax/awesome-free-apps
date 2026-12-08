@@ -92,7 +92,7 @@
 - [Ambie](https://github.com/jenius-apps/ambie) - Use white noise, nature sounds, & more to boost your productivity. 🪟 🟢
 - [BlackHole](https://github.com/ExistentialAudio/BlackHole) - Virtual audio loopback driver for routing audio between macOS applications. 🍎 🟢
 - [BluetoothHandsFreeToggle](https://github.com/Avazbek22/BluetoothHandsFreeToggle) - Fixes Bluetooth headsets stuck in low-quality Hands-Free mode. 🪟 [🟢](https://github.com/Avazbek22/BluetoothHandsFreeToggle)
-- [Fader](https://github.com/pantafive/fader) - Menu bar audio output switching, per-app volume and output device, and playback to several devices at once. 🍎 🟢
+- [Fader](https://github.com/pantafive/fader) - Menu bar mixer that switches the output device, sets volume per app and plays to several devices at once. 🍎 🟢
 
 ### Audio Players
 

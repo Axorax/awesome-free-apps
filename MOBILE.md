@@ -333,6 +333,7 @@
 - [VLC for Mobile](https://www.videolan.org/vlc) - Plays almost all video formats with customizable controls. 🤖 🍎
 - [BSPlayer](https://www.bsplayer.com) - Lightweight video player with subtitle support and hardware acceleration. 🤖 🍎
 - [GOM Player](https://www.gomlab.com) - Versatile video player with a large range of supported formats. 🤖 🍎
+- [Plenka TV](https://plenka.tv/en/) - Media center with a movies and series catalog, free public-domain Open Movies, live TV channels with EPG, and Android TV support. 🤖
 
 ### Video Streaming and Recording
 

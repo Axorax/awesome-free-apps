@@ -415,6 +415,7 @@
 - [Recurred](https://gozman.space/apps/recurred) - Subscription and recurring payment tracker with local storage and iCloud sync. No account required. 🍎
 - [Posnic](https://www.posnic.com/) - Offline-first POS and billing software for retail shops and restaurants. 🪟 🍎 🐧 [🟢](https://github.com/Posnic/POS)
 - [Tape](https://github.com/Yvsleyen00941/Tape) - Stock ticker in the empty corner beside the macOS Dock. 🍎 [🟢](https://github.com/Yvsleyen00941/Tape)
+- [SubVault](https://hellogalatamu.github.io/subvault/) - Offline Windows subscription tracker with 7-day trial alerts, SaaS price hike warnings, and AES-256 license key vault. 🪟
 
 ## Note Taking
 

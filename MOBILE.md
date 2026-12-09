@@ -96,6 +96,7 @@
 - [Dolby On](https://www.dolby.com/apps/dolby-on) - Enhances audio recordings with noise reduction and spatial sound effects. 🤖 🍎
 - [Otter](https://otter.ai) - Transcribes audio in real-time while recording. 🤖 🍎
 - [ShizuCallRecorder](https://github.com/kitsumed/ShizuCallRecorder) - Empowers ADB through Shizuku to record phone calls on non-rooted device. 🤖 🟢
+- [CapyMind](https://play.google.com/store/apps/details?id=com.capyful.capymind) - Voice recorder and speech-to-text that uses your own API key, with audio import, editing while you listen, and TXT, DOCX and SRT export. 🤖
 
 ### DJ Software
 

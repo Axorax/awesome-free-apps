@@ -353,6 +353,8 @@
 - [TunnelBear](https://www.tunnelbear.com) - Simple VPN app with a friendly interface and a free plan. 🤖 🍎
 - [Windscribe](https://windscribe.com) - Privacy-focused VPN with a free option and wide server coverage. 🤖 🍎 🟢
 - [Betternet](https://www.betternet.co) - Fast, free VPN for browsing securely and privately. 🤖 🍎
+- [HotaruNet](https://github.com/OneForAllHub/HotaruNet) - Free, open-source zero-config anti-censorship VPN for Android with RTT-first routing and Xray-core. 🤖 🟢
+
 
 ## Health and Wellness
 

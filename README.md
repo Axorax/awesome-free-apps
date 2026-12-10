@@ -373,6 +373,7 @@
 - [Google Workspace](https://workspace.google.com) - Cloud-based suite for document collaboration. 🪟 🍎 🐧
 - [OnlyOffice](https://onlyoffice.com) - Office suite with collaboration features. 🪟 🍎 🐧 🟢
 - [WPS Office](https://wps.com) - Lightweight office suite compatible with MS file formats. 🪟 🍎 🐧
+- [gauzzaDocs](https://mattgauzza.github.io/gauzzaDocs/) - Local office suite for docs, sheets, slides and PDFs, with a command line tool that lets AI agents edit the file you have open. 🪟 🍎 🐧 [🟢](https://github.com/mattgauzza/gauzzaDocs)
 
 
 ### E-book

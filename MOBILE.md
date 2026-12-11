@@ -253,6 +253,7 @@
 ## Education
 
 - [LearnClash](https://learnclash.com) - Competitive learning app with 1v1 quiz duels on any topic, skill-based matchmaking and built-in spaced repetition. Free daily duels, no ads. 🤖 🍎
+- [Scratchpad for iPhone & iPad](https://scratchpad.bots.partners) - Unofficial port of the Scratch 3 block coding editor with on-screen keys for keyboard games. Works offline, no ads, no accounts. 🍎
 
 ## Text Editors
 

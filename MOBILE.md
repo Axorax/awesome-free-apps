@@ -339,6 +339,7 @@
 - [Twitch](https://www.twitch.tv) - Stream and watch live gaming content from mobile devices. 🤖 🍎
 - [YouTube](https://www.youtube.com) - Stream and upload videos to the world’s largest video platform. 🤖 🍎
 - [OBS Studio (via Streamlabs)](https://streamlabs.com) - Stream or record gameplay, tutorials, and live events. 🤖 🍎
+- [YapCam](https://apps.apple.com/app/id6809358324) - Camera with a teleprompter that scrolls your script as you speak, for recording talking-head videos. 🍎
 
 ### Video Converters and Compressors
 

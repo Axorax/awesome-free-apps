@@ -89,6 +89,7 @@
 - [Foobar2000](https://foobar2000.org) - Minimalist player supporting advanced playback features and customization. 🤖 🍎
 - [Retro Music](https://retromusic.app) - A cleen music player made for android with speed controls and multiple themes and customizations. 🤖
 - [Music Speed Changer](https://musicspeedchanger.com) - A Music player with mainly speed controls, eq options, and mores. 🤖 🍎
+- [Listenjar](https://listenjar.com) - Podcast app that plays YouTube too, with chapters, transcripts, OPML import/export, and a sleep timer. 🤖 🍎 [🟢](https://github.com/listenjar/app)
 
 ### Audio Recording
 

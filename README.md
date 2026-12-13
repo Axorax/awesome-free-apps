@@ -100,6 +100,7 @@
 - [Karafun](https://karafun.com) - Collection of karaoke songs across multiple genres. Play your own CDG files or use downloads from YouTube. 🪟
 - [MusicBee](https://getmusicbee.com) - Feature-rich music player and manager. 🪟
 - [Strawberry Music Player](https://strawberrymusicplayer.org) - Music player for organizing and playing your audio collection. 🪟 🍎 🐧
+- [Listenjar](https://listenjar.com) - Podcast app that plays YouTube too, with chapters, transcripts, OPML import/export, and a sleep timer. 🪟 🍎 🐧 [🟢](https://github.com/listenjar/app)
 
 ### Audio Recording
 

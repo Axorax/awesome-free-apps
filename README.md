@@ -834,6 +834,7 @@
 - [Revo Uninstaller](https://www.revouninstaller.com/revo-uninstaller-free-download) - Advanced uninstaller to remove programs and residual files with free tier. 🪟
 - [PureMac](https://github.com/momenbasel/PureMac) - macOS app manager and system cleaner for uninstalling apps, removing orphaned files, and cleaning caches. 🍎 🟢
 - [Dusty](https://github.com/yagcioglutoprak/dusty) - macOS menu bar cleaner for reclaiming space from safe caches, logs, and developer artifacts. 🍎 🟢
+- [Cublet](https://github.com/Undertone0809/Cublet) - Open-source macOS disk space analyzer, SQLite scan-diff growth tracker, and safe rebuildable-cache cleaner with a local MCP server. 🍎 🟢
 
 ### Screenshot
 

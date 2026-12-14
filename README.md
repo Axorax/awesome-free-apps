@@ -611,6 +611,7 @@
 
 - [SaneHosts](https://sanehosts.com) - macOS hosts file manager for system-wide ad and tracker blocking. 🍎 [🟢](https://github.com/sane-apps/SaneHosts)
 - [Holeberry](https://holeberryapp.com) - Native macOS menu bar app to monitor and control Pi-hole instances with blocking stats, timed disable, and one-click unblocking. 🍎 [🟢](https://github.com/pedrovieira/Holeberry)
+- [Clean Web](https://cleanweb.app/) - System-wide ad, tracker and scam blocker for macOS that keeps lookups private with Apple's Private Information Retrieval, with a free tier. 🍎
 
 ## Image Viewers
 

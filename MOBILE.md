@@ -58,6 +58,7 @@
 - [Security](#security)
   - [Antivirus](#antivirus)
   - [Password Managers](#password-managers)
+  - [Ad & Tracker Blocking](#ad-tracker-blocking)
 - [Image Viewers](#image-viewers)
 - [Remote Access](#remote-access)
 - [Video](#video)
@@ -303,6 +304,10 @@
 - [Bitwarden](https://bitwarden.com) - Open-source password manager with end-to-end encryption. 🤖 🍎 🟢
 - [LastPass](https://www.lastpass.com) - Store and autofill passwords securely across devices. 🤖 🍎
 - [1Password](https://1password.com) - Advanced password management with family sharing options. 🤖 🍎
+
+### Ad & Tracker Blocking
+
+- [Clean Web](https://cleanweb.app/) - System-wide ad, tracker and scam blocker for macOS that keeps lookups private with Apple's Private Information Retrieval, with a free tier. 🍎
 
 ## Image Viewers
 

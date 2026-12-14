@@ -190,7 +190,7 @@
 - [ThunderBird](https://thunderbird.net) - Email client for easier management. 🪟 🍎 🐧 🟢
 - [Tutanota](https://tutanota.com) - Encrypted service focused on privacy. 🪟 🍎 🐧
 - [Aster Mail](https://astermail.org) - Private, end-to-end encrypted email with post-quantum protection, PGP, aliases, and custom domains. 🪟 🍎 🐧 [🟢](https://github.com/Aster-Privacy/Aster-Mail)
-- [InkMail](https://inkmail.app) - A private, local-first email client with unlimited accounts and tracking pixels blocked. Freemium. 🪟🐧
+- [InkMail](https://inkmail.app) - A private, local-first email client with unlimited accounts and tracking pixels blocked. Freemium. 🪟🍎🐧
 
 ## Compression and Archiving
 

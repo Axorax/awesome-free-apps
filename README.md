@@ -550,6 +550,7 @@
 
 ## Graphics Tools
 
+- [appstore-png-check](https://github.com/luengratanasang-lgtm/appstore-png-check) - Command-line tool that validates App Store and Google Play PNG screenshot sizes and strips hidden alpha channels into opaque 24-bit RGB. 🪟 🍎 🐧 🟢
 - [GIMP](https://gimp.org) - Versatile image editor for tasks like photo manipulation and graphic design. 🪟 🍎 🐧 🟢 ⭐
 - [Inkscape](https://inkscape.org/en) - Vector graphics editor used for creating logos, illustrations, and more. 🪟 🍎 🐧 🟢 ⭐
 - [Krita](https://krita.org) - Digital painting software designed for illustrators and concept artists. 🪟 🍎 🐧 🟢 ⭐

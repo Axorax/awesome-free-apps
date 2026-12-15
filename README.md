@@ -244,6 +244,7 @@
 - [FastCopy](https://fastcopy.jp) - Copy and move files in batch. 🪟
 - [TeraCopy](https://codesector.com/teracopy) - Copy and move multiple files. 🪟 🍎
 - [Blip](https://blip.net) - Direct file transfer app with unlimited file sizes, folder support, and transfer resume. 🪟 🍎 ⭐
+- [Beam](https://alonhbd23.github.io/beam) - Local file transfer app with native Apple AirDrop on Linux, Wi-Fi 6 QR sharing for iOS and Android, and LAN discovery. 🪟 🐧 [🟢](https://github.com/alonhbd23/beam)
 
 ### Sync and Clone
 

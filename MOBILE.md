@@ -253,6 +253,7 @@
 ## Education
 
 - [LearnClash](https://learnclash.com) - Competitive learning app with 1v1 quiz duels on any topic, skill-based matchmaking and built-in spaced repetition. Free daily duels, no ads. 🤖 🍎
+- [Ciguang (Word Atlas)](https://api.billswise.cn/app/en/) - Illustrated IELTS & academic English vocabulary app with 7,298 custom word illustrations, FSRS-6 spaced repetition, offline review, and zero ads. 🍎
 
 ## Text Editors
 

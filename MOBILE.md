@@ -133,6 +133,7 @@
 - [Telegram](https://telegram.org) - Cloud-based messaging with large group support and file sharing. 🤖 🍎
 - [WhatsApp](https://www.whatsapp.com) - End-to-end encrypted messaging with voice and video calls. 🤖 🍎
 - [Element](https://element.io) - Secure messaging with Matrix protocol and decentralized features. 🤖 🍎 🟢
+- [yoio](https://github.com/bitchballout/yoio-bot) - Brazilian rule-based chatbot for Android, no AI or LLM, that learns words and researches answers. 🤖 🟢
 
 ### Email Clients
 

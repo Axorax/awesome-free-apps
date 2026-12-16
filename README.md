@@ -361,6 +361,7 @@
 
 - [CDisplayEx](https://www.cdisplayex.com) - Lightweight comic book reader (.cbr, .cbz, .pdf, manga). 🪟
 - [InvoiceFlowAI](https://www.orz.md/invoice-downloader/) - Collects PDF, OFD, and XML invoices from QQ or 163 email, uses OCR to classify them, and exports Excel summaries for review. 🪟 🍎 [🟢](https://github.com/EthanYoQ/Invoice-Downloader)
+- [Document Anonymizer](https://github.com/jesusfernandezgomez/anonimizador-documentos) - Removes names, ID numbers, phone numbers and other personal data from PDF, Word and Excel files offline, with a review step before saving. 🪟 [🟢](https://github.com/jesusfernandezgomez/anonimizador-documentos)
 
 ### Office Suites
 

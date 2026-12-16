@@ -158,6 +158,7 @@
 - [Mullvad Browser](https://mullvad.net/en/download/browser) - Privacy browser with Tor, anti-fingerprinting, and Mullvad VPN. 🪟 🍎 🐧 [🟢](https://github.com/mullvad/mullvad-browser)
 - [Vivaldi](https://vivaldi.com) - Customizable browser putting you in control. 🪟 🍎 🐧
 - [Zen Browser](https://zen-browser.app) - Beautifully designed, privacy-focused browser with custom mods. 🪟 🍎 🐧 [🟢](https://github.com/zen-browser/desktop)
+- [Cam](https://github.com/cam-browser/cam-browser) - Native Swift browser for macOS 26 with Liquid Glass windows, built-in ad and tracker blocking, and an optional on-device AI helper. 🍎 [🟢](https://github.com/cam-browser/cam-browser)
 
 ## Communication
 

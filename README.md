@@ -635,6 +635,7 @@
 - [wmWebStack](https://webstack.wikimint.com) - Local server stack with one-click live publishing and remote device access. 🪟
 - [Remmina](https://remmina.org) - Remote access screen and file sharing to your desktop. 🐧
 - [RemSupp](https://remsupp.com) - Simple remote desktop. 🪟 🍎 🐧
+- [MyXterm](https://myxterm.org) - SSH, SFTP, Telnet and serial client and connection manager with tunnels, X11, and RDP and VNC in a tab. 🪟 🍎 🐧 [🟢](https://github.com/adramelech/MyXterm)
 
 ## Video
 

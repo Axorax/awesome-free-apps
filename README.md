@@ -244,6 +244,7 @@
 - [FastCopy](https://fastcopy.jp) - Copy and move files in batch. 🪟
 - [TeraCopy](https://codesector.com/teracopy) - Copy and move multiple files. 🪟 🍎
 - [Blip](https://blip.net) - Direct file transfer app with unlimited file sizes, folder support, and transfer resume. 🪟 🍎 ⭐
+- [FluentCopy](https://luminayun.cn/fluentcopy/) - Windows 10/11 file transfer tool with Explorer drag-and-drop, live progress, and stop/rollback. 🪟
 
 ### Sync and Clone
 

@@ -203,7 +203,7 @@
 - [Network Analyzer](https://apps.apple.com/us/app/network-analyzer/id562315041) - Diagnose Wi-Fi and network problems with detailed insights. 🍎
 - [NetMonster](https://play.google.com/store/apps/details?id=cz.mroczis.netmonster) - Displays detailed information about cellular networks. 🤖
 - [Moni Proxy](https://moniproxy.com) - Capture, inspect, mock, and replay HTTPS API traffic directly on your device. 🤖 🍎
-- [12happy](https://www.12hpy.com/) - Uptime monitoring for websites and APIs with push alerts and live status, free for 50 monitors; each failure is confirmed from a second location before it alerts. 🤖 🍎
+- [12happy](https://www.12hpy.com/) - Uptime monitoring for websites and APIs with push alerts and live status, free for 50 monitors; by default a failure is confirmed from a second location before it alerts. 🤖 🍎
 
 ### Game Engines
 

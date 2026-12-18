@@ -583,6 +583,7 @@
 - [MakeHuman](https://static.makehumancommunity.org/makehuman.html) - 3D human modeler for creating realistic character models. 🪟 🍎 🐧 🟢
 - [OpenSCAD](https://openscad.org) - Script-based 3D CAD modeler for creating precise solid geometry. 🪟 🍎 🐧
 - [Wings 3D](https://www.wings3d.com) - 3D modeling software focusing on subdivision modeling. 🪟 🍎 🐧 🟢
+- [PrivCAD](https://privcad.com/) - Browser-local WebGL2 CAD and 3D mesh workbench for viewing STEP/IGES/STL/3MF/GLB/DXF/G-Code, 5-stage STL repair, REV-A/B deviation diff, and batch ZIP conversion with zero server uploads. 🪟 🍎 🐧
 
 ## Security
 

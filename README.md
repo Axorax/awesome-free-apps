@@ -474,6 +474,7 @@
 - [MarkEdit](https://github.com/MarkEdit-app/MarkEdit) - Native Markdown editor for macOS with a TextEdit-like workflow and local-file editing. 🍎 🟢
 - [Cate](https://cate.cero-ai.com) - Code editor on an infinite zoomable canvas where editors, terminals, browsers, and AI agent panels float in a spatial workspace, with docking, detachable windows, and per-project layout persistence. 🪟 🍎 🐧 [🟢](https://github.com/0-AI-UG/cate)
 - [AI Novel Writer](https://www.orz.md/ai-novel-writer/) - Organizes characters, worldbuilding, outlines, chapters, review, and revision for long-form fiction, with Ollama support. 🪟 🍎 [🟢](https://github.com/EthanYoQ/AI-Novel-Writer)
+- [Biz Novel Studio](https://biznovelstudio.com) - AI novel writing studio that plans and writes complete long-form novels chapter by chapter from a single idea, with the author in control. Bring your own API key. 🪟 🍎 🐧 [🟢](https://github.com/ExplosiveCoderflome/AI-Novel-Writing-Assistant)
 
 ## Download Managers
 

@@ -356,6 +356,7 @@
 - [VMWare Workstation](https://vmware.com/products/desktop-hypervisor/workstation-and-fusion) - Virtualization software with advanced features. 🪟 🍎 🐧
 - [eryph-zero](https://eryph.io) - Tool for building VMs as if they were running in the cloud, but locally on Windows. 🪟 🟢
 - [Mocker](https://github.com/us/mocker) - Docker-compatible container CLI for macOS built on Apple's Containerization framework. 🍎 [🟢](https://github.com/us/mocker)
+- [Gold VM Manager](https://goldvmmanager.com/) - Native macOS & Windows app that runs AI coding agents like Claude Code inside isolated VMs — each agent gets its own machine, proxy egress, and files, with drag-and-drop delivery between host and VMs. 🪟 🍎 🟢
 
 ## Documents
 

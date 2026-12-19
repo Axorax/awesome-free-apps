@@ -158,7 +158,7 @@
 - [KWGT Kustom Widget Maker](https://kustom.rocks) - Create personalized widgets for your home screen. 🤖
 - [Super Status Bar](https://tombayley.dev) - Modify status bar gestures, indicators, and visuals. 🤖
 - [Mohnish Island](https://github.com/mohnish-ydv/mohnish-island) - Free, open-source Dynamic Island-style live activity pill for Android with no INTERNET permission, OTP pill, toolbox and offline QR scanner. 🤖 🟢
-- [Icon Themer](https://apps.apple.com/us/app/icon-themer/id1534126062) - Create custom app icons for iOS. 🍎 - [Icon Themer](https://apps.apple.com/us/app/icon-themer/id1534126062) - Customize app icons for a unique home screen look. 🍎
+- [Icon Themer](https://apps.apple.com/us/app/icon-themer/id1534126062) - Customize app icons for a unique home screen. 🍎 - [Icon Themer](https://apps.apple.com/us/app/icon-themer/id1534126062) - Customize app icons for a unique home screen look. 🍎
 
 ### Wallpaper Tools
 

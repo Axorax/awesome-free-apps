@@ -180,6 +180,7 @@
 - [Resilio Sync](https://www.resilio.com) - Securely sync large files across devices with no cloud dependency. 🤖 🍎
 - [Cloner](https://play.google.com/store/apps/details?id=com.genonbeta.TrebleShot) - Transfer files directly between Android devices using Wi-Fi. 🤖
 - [Documents by Readdle](https://readdle.com/documents) - Manage files and sync with cloud storage services like Google Drive and Dropbox. 🍎
+- [Gibbit](https://play.google.com/store/apps/details?id=app.gibbit.share) - Sends photos, files, folders, text, and installed apps to a nearby Android phone, or to a browser on an iPhone or computer, with no account and no cloud copy. 🤖
 
 ## Developer Tools
 

@@ -367,6 +367,9 @@
 - [Question Cards](https://questioncards.app) - Free conversation cards for couples, first dates, friends, and deep talks on iPhone and iPad. 🍎
 - [CareClinic](https://careclinic.io/) - Track symptoms, medications, mood, sleep, and daily health patterns in one journal. 🤖 🍎
 - [Desk Movement Breaks](https://play.google.com/store/apps/details?id=com.appfactory.deskmovementbreaks) - Offers short seated or standing routines with quiet-office and limited-space filters, silent reminders, and private local history. 🤖
+- [PixApply Sleep Sounds](https://pixapply.com/uygulama/sleep-sounds) - Free sleep sounds in the browser: white, brown and pink noise, rain, ocean and binaural beats with a sleep timer. No account needed.
+- [PixApply Schumann Resonance](https://pixapply.com/uygulama/schumann) - Play Earth's 7.83 Hz Schumann resonance tone generated live in the browser. No login required.
+
 
 ## Sports
 
@@ -416,3 +419,9 @@
 - [DiskUsage](https://play.google.com/store/apps/details?id=com.google.android.diskusage) - Visualize and analyze storage space usage with color-coded charts. 🤖
 - [Storage Analyzer](https://play.google.com/store/apps/details?id=com.cleo.storageanalyzer) - Analyze storage usage and manage files effectively. 🤖
 - [Disk Space Analyzer](https://apps.apple.com/us/app/disk-space-analyzer/id1445583695) - Visualize disk usage to free up space easily. 🍎
+
+### Browser Tools
+
+- [PixApply YouTube Summarizer](https://pixapply.com/uygulama/youtube-summarizer) - Paste a YouTube link and get a timestamped summary in the browser. No account or upload needed.
+- [PixApply Water Eject](https://pixapply.com/uygulama/water-eject) - Eject water from your phone speaker with a calibrated 165 Hz tone generated on-device. Works in any mobile browser.
+- [PixApply Mosquito Repellent](https://pixapply.com/uygulama/mosquito-repellent) - Ultrasonic mosquito repellent that plays a quiet deterrent tone in the browser. No app install or login.

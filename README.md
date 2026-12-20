@@ -250,6 +250,7 @@
 - [FreeFileSync](https://freefilesync.org) - Tool for comparing and syncing files or folders. 🪟 🍎 🐧 🟢 ⭐
 - [rclone](https://rclone.org) - Command-line tool for managing and syncing files with cloud storage. 🪟 🍎 🐧
 - [Syncthing](https://github.com/syncthing/syncthing) - Continuous file synchronization for multiple computers. 🪟 🍎 🐧 🟢
+- [CryptoUpload](https://cryptoupload.org) - Encrypts files on your computer before backing them up to S3, SFTP, WebDAV, Google Drive or a local disk; public beta. 🪟 🐧 [🟢](https://github.com/cryptoupload/CryptoUpload)
 
 ### Data Recovery
 - [ReviveUSB](https://barbellsoft.com/revive/) - Recovers files from failing or RAW USB drives by imaging the drive first, then repairs it. 🪟

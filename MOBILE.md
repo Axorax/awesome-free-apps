@@ -375,6 +375,7 @@
 ## Utility
 
 - [AI Dictation](https://aidictation.com) - Voice-to-text through an iOS keyboard or Android floating microphone, with offline recognition on supported devices and optional cloud transcription and cleanup. 🤖 🍎 [🟢](https://github.com/writingmate/aidictation)
+- [SayLater](https://saylater.qiayanai.com/) - Free offline reminders with an optional alarm a minute after an unanswered vibration. 🍎
 
 ### Clipboard Management
 

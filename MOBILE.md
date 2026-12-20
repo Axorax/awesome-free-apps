@@ -410,6 +410,7 @@
 - [Screenshot Easy](https://play.google.com/store/apps/details?id=com.icecoldapps.screenshot) - Simple app to take screenshots with multiple capture methods. 🤖
 - [Screenshot Capture](https://play.google.com/store/apps/details?id=com.screenshot.capture) - Capture screenshots with one tap and edit them immediately. 🤖
 - [LongShot](https://play.google.com/store/apps/details?id=com.tackapp.longshot) - Take long screenshots of webpages or chat conversations. 🤖
+- [InfiSnap](https://apps.apple.com/us/app/infisnap/id6827345439) - Stitch long chats, receipts, and web pages using real pixels with offline OCR search and A4 PDF export. 🍎
 
 ### Space Visualizer
 

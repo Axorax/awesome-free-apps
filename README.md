@@ -635,6 +635,7 @@
 - [wmWebStack](https://webstack.wikimint.com) - Local server stack with one-click live publishing and remote device access. 🪟
 - [Remmina](https://remmina.org) - Remote access screen and file sharing to your desktop. 🐧
 - [RemSupp](https://remsupp.com) - Simple remote desktop. 🪟 🍎 🐧
+- [ZippDesk](https://www.zippdesk.com/) - Cross-platform remote desktop with up to 4K 144 FPS streaming, end-to-end encryption, multi-monitor sessions, file transfer, and a headless Linux agent. 🪟 🍎 🐧
 
 ## Video
 

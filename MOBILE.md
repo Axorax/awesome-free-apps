@@ -317,6 +317,7 @@
 - [AnyDesk](https://anydesk.com) - Fast remote desktop app with low latency. 🤖 🍎
 - [Chrome Remote Desktop](https://remotedesktop.google.com) - Securely access your desktop from mobile. 🤖 🍎
 - [Splashtop Personal](https://www.splashtop.com/personal) - Stream your desktop to mobile devices with high quality. 🤖 🍎
+- [ZippDesk](https://www.zippdesk.com/) - Remote desktop app for controlling Mac, Windows, and Linux computers from a phone or tablet, with file transfer and multi-monitor sessions. 🤖 🍎
 
 ## Video
 

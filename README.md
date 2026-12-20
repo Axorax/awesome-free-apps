@@ -719,6 +719,7 @@
 - [v2rayN](https://github.com/2dust/v2rayN) - Open source GUI for Xray and Sing-box. 🪟 🍎 🐧 🟢
 - [WireGuard](https://wireguard.com) - Fast, secure VPN protocol designed for simplicity. 🪟 🍎 🐧 [🟢](https://www.wireguard.com/repositories)
 - [Tailscale](https://tailscale.com) - Mesh VPN client for secure private networks using WireGuard. 🪟 🍎 🐧
+- [NikkiNet](https://github.com/MyNameIsNikki/NikkiNet) - Windows proxy manager built on sing-box with a local panel and automatic verification and scoring of public proxy nodes. 🪟 🟢
 
 ## Utility
 

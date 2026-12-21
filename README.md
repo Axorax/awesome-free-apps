@@ -509,6 +509,7 @@
 - [ProtonUp-Qt](https://davidotek.github.io/protonup-qt) - Tool for managing Proton/Wine compatibility. 🐧 [🟢](https://github.com/DavidoTek/ProtonUp-Qt)
 - [Porting Kit](https://portingkit.com) - Install Windows games on Mac. 🍎
 - [Ubisoft Connect](https://ubisoftconnect.com) - Game launcher for Ubisoft titles. 🪟 🍎
+- [Vela](https://novaprod.github.io/Vela/) - Console-style home screen for Steam, Epic, GOG, Xbox and other games, used with a controller. 🪟 [🟢](https://github.com/novaprod/Vela)
 
 ### Cloud Gaming
 

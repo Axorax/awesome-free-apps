@@ -253,6 +253,8 @@
 ## Education
 
 - [LearnClash](https://learnclash.com) - Competitive learning app with 1v1 quiz duels on any topic, skill-based matchmaking and built-in spaced repetition. Free daily duels, no ads. 🤖 🍎
+- [Flipdeck](https://runlumi.app/apps/flipdeck/) - Offline flashcard app with spaced repetition for iPhone and iPad, free with no ads or account. 🍎
+
 
 ## Text Editors
 

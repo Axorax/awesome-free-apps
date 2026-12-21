@@ -670,6 +670,7 @@
 - [SMPlayer](https://sourceforge.net/projects/smplayer) - Media player with the ability to remember playback settings and support for various video formats. 🪟 🍎 🐧
 - [Videotape](https://usuaia.com/videotape) - Simple and minimalist video player for quick playback of local video files. 🪟
 - [VLC Media Player](https://videolan.org/vlc) - Media player supporting almost all video formats. 🪟 🍎 🐧 🟢
+- [Wuai](https://wuai.app) - On-device captions from speech in 100 languages for web videos, video links and local video files, with real-time translation, dual subtitles and .srt/.vtt export. Free plan for captions, paid upgrade for translation. 🪟 🍎
 
 ### Video Streaming and Recording
 

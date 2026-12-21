@@ -333,6 +333,7 @@
 - [VLC for Mobile](https://www.videolan.org/vlc) - Plays almost all video formats with customizable controls. 🤖 🍎
 - [BSPlayer](https://www.bsplayer.com) - Lightweight video player with subtitle support and hardware acceleration. 🤖 🍎
 - [GOM Player](https://www.gomlab.com) - Versatile video player with a large range of supported formats. 🤖 🍎
+- [Wuai](https://wuai.app) - On-device captions from speech in 100 languages for web videos, video links and local video files, with real-time translation, dual subtitles and .srt/.vtt export. Free plan for captions, paid upgrade for translation. 🤖
 
 ### Video Streaming and Recording
 

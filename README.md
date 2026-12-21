@@ -612,6 +612,10 @@
 - [SaneHosts](https://sanehosts.com) - macOS hosts file manager for system-wide ad and tracker blocking. 🍎 [🟢](https://github.com/sane-apps/SaneHosts)
 - [Holeberry](https://holeberryapp.com) - Native macOS menu bar app to monitor and control Pi-hole instances with blocking stats, timed disable, and one-click unblocking. 🍎 [🟢](https://github.com/pedrovieira/Holeberry)
 
+### Personal Data Removal
+
+- [f*ck_data_brokers](https://databrokers.dev/) - Local tool for drafting, sending, and tracking data broker deletion requests through your own mailbox. 🪟 🍎 🐧 [🟢](https://github.com/gary23w/f-ck_data_brokers)
+
 ## Image Viewers
 
 - [ImageGlass](https://imageglass.org) - Lightweight, versatile image viewer. 🪟 🟢 ⭐

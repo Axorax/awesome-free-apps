@@ -363,6 +363,7 @@
 - [InvoiceFlowAI](https://www.orz.md/invoice-downloader/) - Collects PDF, OFD, and XML invoices from QQ or 163 email, uses OCR to classify them, and exports Excel summaries for review. 🪟 🍎 [🟢](https://github.com/EthanYoQ/Invoice-Downloader)
 
 ### Office Suites
+- [Image to Excel](https://imagetoexcel.io/) - Free browser-based, layout-aware AI OCR web tool for converting images, invoices, and scanned PDFs into structured Excel (.xlsx) and CSV tables.
 
 - [LibreOffice](https://libreoffice.org) - Popular and easy to use office suite. 🪟 🍎 🐧 🟢 ⭐
 - [Apache OpenOffice](https://openoffice.org) - Suite for documents, spreadsheets, etc. 🪟 🍎 🐧 🟢

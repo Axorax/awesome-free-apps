@@ -253,6 +253,7 @@
 ## Education
 
 - [LearnClash](https://learnclash.com) - Competitive learning app with 1v1 quiz duels on any topic, skill-based matchmaking and built-in spaced repetition. Free daily duels, no ads. 🤖 🍎
+- [Spelling Bee Hive](https://www.spellingbeehive.com) - Spelling bee practice with each word read aloud, instant checking, definitions, origins and example sentences, nine levels from school to championship words, grade lists and daily contests. No ads. 🤖 🍎
 
 ## Text Editors
 

@@ -253,6 +253,7 @@
 ## Education
 
 - [LearnClash](https://learnclash.com) - Competitive learning app with 1v1 quiz duels on any topic, skill-based matchmaking and built-in spaced repetition. Free daily duels, no ads. 🤖 🍎
+- [Daily Speaking - Beginner Talk](https://spinodehong-web.github.io/daily-speaking-showcase/) - Free iPhone English speaking practice for absolute beginners with 720 real-life map levels where you walk to a character, listen, and answer out loud, plus shadowing and pronunciation self-check. No ads or in-app purchases. 🍎
 
 ## Text Editors
 

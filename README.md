@@ -670,6 +670,7 @@
 - [SMPlayer](https://sourceforge.net/projects/smplayer) - Media player with the ability to remember playback settings and support for various video formats. 🪟 🍎 🐧
 - [Videotape](https://usuaia.com/videotape) - Simple and minimalist video player for quick playback of local video files. 🪟
 - [VLC Media Player](https://videolan.org/vlc) - Media player supporting almost all video formats. 🪟 🍎 🐧 🟢
+- [OpenPlayX](https://github.com/openplayx/openplayx) - Media player for local libraries, NAS, Plex, Jellyfin and Emby with free core playback. 🪟 🍎 🐧
 
 ### Video Streaming and Recording
 

@@ -249,6 +249,7 @@
 - [不拖 (Butuo)](https://apps.apple.com/app/id6761042128) - Minimalist to-do app with local-only storage. No account, no server, no sync. Free. 🍎
 - [Notely Voice](https://github.com/tosinonikute/NotelyVoice) - 100% private notes and free AI voice-to-text transcription. [🟢](https://github.com/tosinonikute/NotelyVoice)
 - [DailyVox](https://getdailyvox.com) - Free AI voice diary with on-device transcription, mood tracking, and Digital Twin. No cloud, no accounts. 🍎 [🟢](https://github.com/intrepidkarthi/dailyvox)
+- [随手记 (Quick Note)](https://github.com/xingxiws/quicknote) - Offline Android daily notes and memo app with photo memos, voice input, reminders and Chinese calendar. 🤖
 
 ## Education
 
@@ -303,6 +304,7 @@
 - [Bitwarden](https://bitwarden.com) - Open-source password manager with end-to-end encryption. 🤖 🍎 🟢
 - [LastPass](https://www.lastpass.com) - Store and autofill passwords securely across devices. 🤖 🍎
 - [1Password](https://1password.com) - Advanced password management with family sharing options. 🤖 🍎
+- [密码本 (Password Book)](https://github.com/xingxiws/passwordbook) - Offline Android password manager with AES-256-GCM encryption, categories, search, fingerprint unlock and encrypted backups. 🤖
 
 ## Image Viewers
 

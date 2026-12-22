@@ -510,6 +510,8 @@
 - [Porting Kit](https://portingkit.com) - Install Windows games on Mac. 🍎
 - [Ubisoft Connect](https://ubisoftconnect.com) - Game launcher for Ubisoft titles. 🪟 🍎
 
+- [Vodka GTA Tools](https://vodkagta.com/) - Free browser-local PC/VRAM compatibility checker, SHA-256 release verifier, frame-time CSV analyzer, and sourced GPU benchmark database for the open-source VODKA compatibility layer.
+
 ### Cloud Gaming
 
 - [Antstream Arcade](https://www.antstream.com) - Free tier with retro games playable via the cloud. 🪟 🍎 🐧

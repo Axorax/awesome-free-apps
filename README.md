@@ -170,6 +170,7 @@
 - [Slack](https://slack.com) - Collaboration hub for teams with messaging, file sharing, and integrations. 🪟 🍎 🐧
 - [Viber](https://viber.com) - Free messaging app with text, voice, video calls, and file sharing. 🪟 🍎 🐧
 - [Microsoft Teams](https://microsoft.com/en-us/microsoft-teams/group-chat-software) - Team communication platform with chat, file sharing, and video conferencing. 🪟 🍎 🐧
+- [Alook](https://alook.ai) - Open-source team and community chat app with unlimited channels, DMs, and optional local AI coding agent rooms. 🪟 🍎 🐧 [🟢](https://github.com/alookai/alook)
 
 ### Email Clients
 

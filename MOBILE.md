@@ -333,6 +333,7 @@
 - [VLC for Mobile](https://www.videolan.org/vlc) - Plays almost all video formats with customizable controls. 🤖 🍎
 - [BSPlayer](https://www.bsplayer.com) - Lightweight video player with subtitle support and hardware acceleration. 🤖 🍎
 - [GOM Player](https://www.gomlab.com) - Versatile video player with a large range of supported formats. 🤖 🍎
+- [OpenPlayX](https://github.com/openplayx/openplayx) - Media player for local libraries, NAS, Plex, Jellyfin and Emby with free core playback. 🤖 🍎
 
 ### Video Streaming and Recording
 

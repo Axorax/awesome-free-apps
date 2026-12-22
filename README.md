@@ -124,6 +124,7 @@
 - [Frescobaldi](https://frescobaldi.org) - Editor for LilyPond to create music scores quickly. 🪟 🍎 🐧
 - [LilyPond](https://lilypond.org) - Music notation program for creating high-quality sheet music. 🪟 🍎 🐧
 - [MuseScore](https://musescore.org) - Software for creating, playing, and sharing sheet music. 🪟 🍎 🐧
+- [Prisjam](https://prisjam.d0d0d9.org/) - Local-first music practice app that splits any song into 6 stems, reads and edits Guitar Pro tabs (GP3–GP8), and includes a built-in guitar/bass rig with NAM and IR support. 🪟 🍎 [🟢](https://github.com/beyond009/prisjam)
 - [TuxGuitar](https://www.tuxguitar.app) - TuxGuitar is an editor and player for multi-track guitar tablatures. It can open Guitar Pro, Power Tab Editor, TablEdit and MIDI files. 🪟 🍎 🐧[🟢](https://github.com/helge17/tuxguitar)
 
 ### Music Production

@@ -858,6 +858,7 @@
 - [JDiskReport](https://www.jgoodies.com/freeware/jdiskreport) - Tool for visualizing disk usage with a variety of charts and graphs. 🪟 🐧
 - [SpaceSniffer](http://www.uderzo.it/main_products/space_sniffer) - Identify large files and folders with an intuitive tree map. 🪟
 - [TreeSize Free](https://jam-software.com/treesize_free) - Visualizes disk space usage in a tree-like structure for easy file management. 🪟
+- [reclaimdev](https://github.com/Mayanknishad9/reclaimdev) - Command-line tool that finds and cleans developer caches, old node_modules folders and WSL/Docker disks. 🪟 🍎 🐧 [🟢](https://github.com/Mayanknishad9/reclaimdev)
 
 ### Trackpad
 

@@ -238,6 +238,7 @@
 - [AnyPDF](https://play.google.com/store/apps/details?id=com.mobileups.anypdf) - Fast, ad-light PDF reader and viewer for Android. 🤖
 - [PDF to Word](https://play.google.com/store/apps/details?id=com.mobileups.pdftowordconverter) - Convert PDF documents to editable Word files on-device. 🤖
 - [DocLens Pro](https://play.google.com/store/apps/details?id=com.mobileups.doclenspro) - Scan documents and run OCR to extract text from images and PDFs. 🤖
+- [PDF AI: Podcast, Notes & Visual Digest](https://sophoninc.com/pdf-ai) - Mobile PDF reader that turns long documents into audio podcasts, structured notes, and visual mind maps across 27 languages. 🤖 🍎
 
 ## Note Taking
 

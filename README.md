@@ -108,6 +108,7 @@
 - [Wavosaur](https://www.wavosaur.com) - Simple audio editor for recording, editing, and processing sound. 🪟
 - [echo99](https://www.echo99.app/) - Private call recorder with on-device transcription and speaker labels. 🍎
 - [akou](https://geiserx.github.io/akou/) - Call and meeting recorder with on-device transcription, speaker labels, timestamped notes, and an MCP server for terminal agents. 🍎 [🟢](https://github.com/GeiserX/akou)
+- [Cue by Sophon](https://heycue.io/) - Desktop voice dictation and meeting transcription workspace with on-device Gemma 4 text polishing. 🪟 🍎
 
 ### DJ Software
 
@@ -373,6 +374,7 @@
 - [Google Workspace](https://workspace.google.com) - Cloud-based suite for document collaboration. 🪟 🍎 🐧
 - [OnlyOffice](https://onlyoffice.com) - Office suite with collaboration features. 🪟 🍎 🐧 🟢
 - [WPS Office](https://wps.com) - Lightweight office suite compatible with MS file formats. 🪟 🍎 🐧
+- [Cue Office](https://cueoffice.ai/) - Desktop Docs, Sheets, Slides, and PDF workspace with free document viewing and optional Premium editing tools. 🪟 🍎
 
 
 ### E-book

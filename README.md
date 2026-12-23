@@ -158,6 +158,7 @@
 - [Mullvad Browser](https://mullvad.net/en/download/browser) - Privacy browser with Tor, anti-fingerprinting, and Mullvad VPN. 🪟 🍎 🐧 [🟢](https://github.com/mullvad/mullvad-browser)
 - [Vivaldi](https://vivaldi.com) - Customizable browser putting you in control. 🪟 🍎 🐧
 - [Zen Browser](https://zen-browser.app) - Beautifully designed, privacy-focused browser with custom mods. 🪟 🍎 🐧 [🟢](https://github.com/zen-browser/desktop)
+- [YARC](https://yarc.app) - Arc-style browser with a sidebar, spaces, split view, built-in ad blocking and import of Arc spaces, pinned tabs and history. 🪟 🍎 🐧 [🟢](https://github.com/yenebeb/yarc)
 
 ## Communication
 

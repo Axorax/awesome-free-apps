@@ -848,6 +848,7 @@
 - [Snipaste](https://snipaste.com) - Free, Customizable, Portable snipping tool.
 - [Keyty](https://keyty.app) - Keyboard and mouse visualizer that displays your keystrokes and clicks in real time for demos, recordings, and livestreams. 🍎 [🟢](https://github.com/keytyapp/Keyty)
 - [capkiku](https://capkiku.com) - Turn a selected screen region into editable Markdown with on-device Apple Vision OCR. 🍎
+- [SnipSearch](https://github.com/kevinpradith/snipsearch) - Circle to Search for Windows 11: snip part of the screen to open a QR code's link, search the text, or look the image up in Google Lens. 🪟 [🟢](https://github.com/kevinpradith/snipsearch)
 
 ### Space Visualizer
 

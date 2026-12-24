@@ -620,6 +620,7 @@
 - [JPEGView](https://sourceforge.net/projects/jpegview) - Lean, fast and highly configurable viewer/editor for JPEG, BMP, PNG, WEBP, TGA, GIF and TIFF images. 🪟
 - [qView](https://interversehq.com/qview) - Visually minimal and space efficient. 🪟 🍎 🐧
 - [XnView](https://xnview.com/en) - Image resizer, batch image converter. 🪟 🍎 🐧
+- [Rosier](https://nao1215.github.io/rosier/) - Opens folders of pictures, videos, and comics (CBZ, CBR, CB7, PDF), up to four side by side. 🪟 🍎 🐧 [🟢](https://github.com/nao1215/rosier)
 
 ## Remote Access
 

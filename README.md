@@ -864,3 +864,4 @@
 - [MiddleDrag](https://middledrag.app) - Three-finger trackpad gestures for middle-click and middle-drag on macOS. 🍎 [🟢](https://github.com/NullPointerDepressiveDisorder/MiddleDrag)
 - [LinearMouse](https://linearmouse.app) - Mouse and trackpad utility for pointer acceleration, scrolling, button mapping, and per-device settings. 🍎 [🟢](https://github.com/linearmouse/linearmouse)
 - [Mos](https://mos.caldis.me) - Mouse utility for smooth scrolling and independent scroll direction settings on macOS. 🍎 [🟢](https://github.com/Caldis/Mos)
+- [Brinkpad](https://github.com/liborvyleta/Brinkpad) - Volume, brightness, and keyboard light sliders on the edges of the trackpad, an app strip at the bottom, and corner presses that mute the microphone. 🍎 [🟢](https://github.com/liborvyleta/Brinkpad)

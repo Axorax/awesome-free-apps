@@ -509,6 +509,7 @@
 - [ProtonUp-Qt](https://davidotek.github.io/protonup-qt) - Tool for managing Proton/Wine compatibility. 🐧 [🟢](https://github.com/DavidoTek/ProtonUp-Qt)
 - [Porting Kit](https://portingkit.com) - Install Windows games on Mac. 🍎
 - [Ubisoft Connect](https://ubisoftconnect.com) - Game launcher for Ubisoft titles. 🪟 🍎
+- [Watchflank](https://watchflank.com/pc) - VALORANT tracker and overlay without Overwolf, with post-match 2D tactical replay and AI Coach (3 free Coach reviews included). 🪟
 
 ### Cloud Gaming
 

@@ -326,6 +326,7 @@
 - [InShot](https://inshot.com) - Video editor with trimming, filters, and easy sharing options. 🤖 🍎
 - [VivaVideo](https://www.quvideo.com) - Simple video editing app with a variety of templates and effects. 🤖 🍎
 - [Adobe Premiere Rush](https://www.adobe.com/products/premiere-rush.html) - Mobile version of Premiere Pro for editing and sharing videos. 🤖 🍎
+- [Klapday](https://play.google.com/store/apps/details?id=com.play3rs.klapday) - Group video diary: friends each film 2-second clips during the day and the app assembles them into one shared film every evening. 🤖
 
 ### Video Players
 

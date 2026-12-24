@@ -719,6 +719,7 @@
 - [v2rayN](https://github.com/2dust/v2rayN) - Open source GUI for Xray and Sing-box. 🪟 🍎 🐧 🟢
 - [WireGuard](https://wireguard.com) - Fast, secure VPN protocol designed for simplicity. 🪟 🍎 🐧 [🟢](https://www.wireguard.com/repositories)
 - [Tailscale](https://tailscale.com) - Mesh VPN client for secure private networks using WireGuard. 🪟 🍎 🐧
+- [Nova VPN](https://saltbox-studio.github.io/nova-vpn) - Open-source VPN client for Windows and Android that uses free public VPN Gate and VPNBook servers with no account or signup. 🪟 [🟢](https://github.com/saltbox-studio/nova-vpn)
 
 ## Utility
 

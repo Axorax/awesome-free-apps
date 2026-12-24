@@ -719,7 +719,7 @@
 - [v2rayN](https://github.com/2dust/v2rayN) - Open source GUI for Xray and Sing-box. 🪟 🍎 🐧 🟢
 - [WireGuard](https://wireguard.com) - Fast, secure VPN protocol designed for simplicity. 🪟 🍎 🐧 [🟢](https://www.wireguard.com/repositories)
 - [Tailscale](https://tailscale.com) - Mesh VPN client for secure private networks using WireGuard. 🪟 🍎 🐧
-- [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) - Collects HTTP/SOCKS proxies from 100+ public lists or your own file, checks each one against the site you choose and serves the working ones on one rotating local port, with Clash and sing-box export. 🪟 🍎 🐧 🟢
+- [Proxy Workbench](https://github.com/DavidVoitenko/proxy-workbench) - Free VPN and free proxies in one app: finds the servers itself, checks them on your device and keeps the ones that work now. 🪟 🍎 🐧 🟢
 
 ## Utility
 

@@ -228,6 +228,7 @@
 - [Kobo Books](https://www.kobo.com) - Read eBooks and audiobooks with an integrated store. 🤖 🍎
 - [Lithium](https://play.google.com/store/apps/details?id=com.faultexception.reader) - Lightweight and ad-free eBook reader for EPUB files. 🤖
 - [Apple Books](https://www.apple.com/apple-books) - Manage and read eBooks with built-in audiobook features. 🍎
+- [Mangic](https://mangic.app) - AI manga and manhwa translator for iOS with Safari extension, screenshot, and CBZ/ZIP/PDF support. 🍎
 
 ### PDF Tools
 

@@ -353,6 +353,7 @@
 - [TunnelBear](https://www.tunnelbear.com) - Simple VPN app with a friendly interface and a free plan. 🤖 🍎
 - [Windscribe](https://windscribe.com) - Privacy-focused VPN with a free option and wide server coverage. 🤖 🍎 🟢
 - [Betternet](https://www.betternet.co) - Fast, free VPN for browsing securely and privately. 🤖 🍎
+- [Nova VPN](https://saltbox-studio.github.io/nova-vpn) - Open-source OpenVPN client for Android with a one-tap connect dial and server picker, using free public VPN Gate and VPNBook servers with no account or signup. 🤖 [🟢](https://github.com/saltbox-studio/nova-vpn)
 
 ## Health and Wellness
 

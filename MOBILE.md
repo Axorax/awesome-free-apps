@@ -375,6 +375,7 @@
 ## Utility
 
 - [AI Dictation](https://aidictation.com) - Voice-to-text through an iOS keyboard or Android floating microphone, with offline recognition on supported devices and optional cloud transcription and cleanup. 🤖 🍎 [🟢](https://github.com/writingmate/aidictation)
+- [New Year Countdown: Days](https://play.google.com/store/apps/details?id=com.play3rs.countdown) - Live countdown to New Year, birthdays, weddings and trips in days, hours, minutes and seconds, with yearly repeat, count up after the date and offline use. Free with ads, optional Pro. 🤖
 
 ### Clipboard Management
 

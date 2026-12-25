@@ -764,6 +764,7 @@
 - [LeafyApp](https://leafyapp.uk) - Menu bar vocabulary builder that reads any word on screen, saves it with the sentence around it, and quizzes you on it later. 🍎
 - [AirStats](https://airstats.app) - Lightweight menu bar system monitor for CPU, memory, GPU, network, disk, battery, and temperature, with 24-hour history graphs and a desktop widget. 🍎 [🟢](https://github.com/byrencheema/airstats)
 - [Plainsay](https://plainsay.app/) - Mac menu-bar dictation with free Local Whisper or Parakeet, no account; optional paid Cloud transcription uploads audio. 🍎 [🟢](https://github.com/conrader/plainsay)
+- [Whisper Transcriber Suite](https://whisper-transcriber-suite.com) - Offline speech-to-text with Whisper models: transcribes audio, video and YouTube links into subtitles or documents (SRT, VTT, DOCX, PDF) with speaker labels. 🪟 🍎 🐧 [🟢](https://github.com/Milomilo777/whisper-transcriber-suite)
 
 ### Clipboard Management
 

@@ -251,6 +251,9 @@
 - [rclone](https://rclone.org) - Command-line tool for managing and syncing files with cloud storage. 🪟 🍎 🐧
 - [Syncthing](https://github.com/syncthing/syncthing) - Continuous file synchronization for multiple computers. 🪟 🍎 🐧 🟢
 
+### Data Recovery
+- [ReviveUSB](https://barbellsoft.com/revive/) - Recovers files from failing or RAW USB drives by imaging the drive first, then repairs it. 🪟
+
 ## Developer Tools
 
 - [livewinsize](https://github.com/Axorax/livewinsize) - Visualize window size in pixels and other units. 🪟 🟢 ⭐
@@ -411,6 +414,7 @@
 
 - [Recurred](https://gozman.space/apps/recurred) - Subscription and recurring payment tracker with local storage and iCloud sync. No account required. 🍎
 - [Posnic](https://www.posnic.com/) - Offline-first POS and billing software for retail shops and restaurants. 🪟 🍎 🐧 [🟢](https://github.com/Posnic/POS)
+- [Tape](https://github.com/Yvsleyen00941/Tape) - Stock ticker in the empty corner beside the macOS Dock. 🍎 [🟢](https://github.com/Yvsleyen00941/Tape)
 
 ## Note Taking
 
@@ -435,6 +439,7 @@
 - [Bangle.io](https://bangle.io) - Local-first WYSIWYG note-taking app that keeps notes as portable Markdown files. 🪟 🍎 🐧 [🟢](https://github.com/bangle-io/bangle-io)
 - [Weiyu](https://github.com/Sutera-Diffusus/WeChat-daily) - Windows desktop app that turns local WeChat messages into searchable daily briefings, with automated analysis, speech-to-text, and installer or portable builds. 🪟 [🟢](https://github.com/Sutera-Diffusus/WeChat-daily)
 - [Loofah](https://loofah.io) - Local-first meeting notetaker with on-device transcription and Markdown vault storage. 🍎 [🟢](https://github.com/bart6114/loofah)
+- [MiaoYan](https://github.com/tw93/MiaoYan) - Lightweight Markdown notebook that keeps notes as plain files in a folder you choose, with split preview, LaTeX, Mermaid and slides. 🍎 [🟢](https://github.com/tw93/MiaoYan)
 
 ## Text Editors
 
@@ -758,7 +763,8 @@
 - [Abendrot](https://abendrot.app) - Menu bar screen warmer that cuts blue light on every display with a sunset-based schedule. 🍎 [🟢](https://github.com/matthewrball/abendrot)
 - [LeafyApp](https://leafyapp.uk) - Menu bar vocabulary builder that reads any word on screen, saves it with the sentence around it, and quizzes you on it later. 🍎
 - [AirStats](https://airstats.app) - Lightweight menu bar system monitor for CPU, memory, GPU, network, disk, battery, and temperature, with 24-hour history graphs and a desktop widget. 🍎 [🟢](https://github.com/byrencheema/airstats)
-- [Whisper Transcriber Suite](https://whisper-transcriber-suite.pages.dev) - Offline speech-to-text with Whisper models: transcribes audio, video and YouTube links into subtitles or documents (SRT, VTT, DOCX, PDF) with speaker labels. 🪟 🍎 [🟢](https://github.com/Milomilo777/whisper-transcriber-suite)
+- [Plainsay](https://plainsay.app/) - Mac menu-bar dictation with free Local Whisper or Parakeet, no account; optional paid Cloud transcription uploads audio. 🍎 [🟢](https://github.com/conrader/plainsay)
+- [Whisper Transcriber Suite](https://whisper-transcriber-suite.com) - Offline speech-to-text with Whisper models: transcribes audio, video and YouTube links into subtitles or documents (SRT, VTT, DOCX, PDF) with speaker labels. 🪟 🍎 🐧 [🟢](https://github.com/Milomilo777/whisper-transcriber-suite)
 
 ### Clipboard Management
 
@@ -805,6 +811,7 @@
 - [AltTab](https://alt-tab.app) - Window switcher that brings Windows-style alt-tab previews and controls to macOS. 🍎 [🟢](https://github.com/lwouis/alt-tab-macos)
 - [Waindow](https://www.waindow.app/) - Arranges and restores Mac windows, links local Markdown memos to them, captures long pages, and prevents idle sleep. 🍎
 - [Plonk](https://ostapondo.github.io/Plonk/) - Move and resize windows with custom zones, save layouts as workspaces, and take screenshots. 🍎 [🟢](https://github.com/ostapondo/Plonk)
+- [Stage Manager](https://eugene-tea.github.io/stage-manager/) - Replacement for Apple's Stage Manager with stages that persist across restarts and keyboard switching. 🍎 [🟢](https://github.com/eugene-tea/stage-manager)
 
 ### File Management
 
@@ -820,6 +827,7 @@
 - [Xftp 7](https://netsarang.com/en/xftp) - Flexible SFTP/FTP client for efficient file transfers. 🪟
 - [Sigma File Manager](https://github.com/aleksey-hoffman/sigma-file-manager) - Modern file manager with advanced features. 🪟 🐧 [🟢](https://github.com/aleksey-hoffman/sigma-file-manager)
 - [Cyberduck](https://cyberduck.io) - File transfer client for FTP, SFTP, WebDAV, S3, Azure, OneDrive, and other storage services. 🪟 🍎 [🟢](https://github.com/iterate-ch/cyberduck)
+- [Chatda](https://barbellsoft.com/chatda/) - Fast file search by name and by text inside PDF, Word, Excel, PowerPoint and HWPX files, including external drives and network folders. 🪟 🍎
 
 ### Application Management
 

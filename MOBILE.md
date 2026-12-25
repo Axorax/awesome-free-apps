@@ -116,6 +116,8 @@
 - [n-Track Studio](https://ntrack.com) - Multitrack recording app with built-in effects and automation. 🤖 🍎
 
 
+- [StoreScore](https://github.com/office212/storescore) - Free, open-source, offline generative background-music engine that composes original, royalty-free music on device for stores and businesses. 🤖 🟢
+
 ## Browsers
 
 - [Firefox](https://www.mozilla.org/firefox) - Privacy-focused browser with customizable extensions and tracking protection. 🤖 🍎 🟢
@@ -326,6 +328,8 @@
 - [InShot](https://inshot.com) - Video editor with trimming, filters, and easy sharing options. 🤖 🍎
 - [VivaVideo](https://www.quvideo.com) - Simple video editing app with a variety of templates and effects. 🤖 🍎
 - [Adobe Premiere Rush](https://www.adobe.com/products/premiere-rush.html) - Mobile version of Premiere Pro for editing and sharing videos. 🤖 🍎
+
+- [NovaCut](https://github.com/office212/novacut) - Free, open-source, offline video editor with a timeline, text layers, transitions, effects and real MP4 export, in Hebrew and English. 🤖 🟢
 
 ### Video Players
 

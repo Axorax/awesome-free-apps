@@ -764,6 +764,7 @@
 - [LeafyApp](https://leafyapp.uk) - Menu bar vocabulary builder that reads any word on screen, saves it with the sentence around it, and quizzes you on it later. 🍎
 - [AirStats](https://airstats.app) - Lightweight menu bar system monitor for CPU, memory, GPU, network, disk, battery, and temperature, with 24-hour history graphs and a desktop widget. 🍎 [🟢](https://github.com/byrencheema/airstats)
 - [Plainsay](https://plainsay.app/) - Mac menu-bar dictation with free Local Whisper or Parakeet, no account; optional paid Cloud transcription uploads audio. 🍎 [🟢](https://github.com/conrader/plainsay)
+- [urPal](https://github.com/Sh1fuIs/urPal) - AI assistant that clicks and types in your Windows apps by voice or text, can run two agents in Chrome, and asks before it sends, buys or deletes. Uses your own free Gemini key. 🪟 [🟢](https://github.com/Sh1fuIs/urPal)
 
 ### Clipboard Management
 

@@ -361,6 +361,7 @@
 
 - [CDisplayEx](https://www.cdisplayex.com) - Lightweight comic book reader (.cbr, .cbz, .pdf, manga). 🪟
 - [InvoiceFlowAI](https://www.orz.md/invoice-downloader/) - Collects PDF, OFD, and XML invoices from QQ or 163 email, uses OCR to classify them, and exports Excel summaries for review. 🪟 🍎 [🟢](https://github.com/EthanYoQ/Invoice-Downloader)
+- [OniScholar](https://onischolar.com/desktop) - Reference manager and writing app for AI agents: Claude Code and Codex work in its local library folder, and reading, writing, citing and typesetting happen in one app. Free, with paid cloud sync and built-in AI. 🪟 🍎
 
 ### Office Suites
 

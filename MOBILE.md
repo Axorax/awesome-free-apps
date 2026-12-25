@@ -310,6 +310,7 @@
 - [Fossify Gallery](https://www.fossify.org/apps/gallery) - Privacy-focused photo and video gallery with editing, metadata removal, and protected folders. 🤖 [🟢](https://github.com/FossifyOrg/Gallery)
 - [A+ Gallery](https://play.google.com/store/apps/details?id=com.atomicadd.filedir) - Organize and view photos by date, location, and albums. 🤖
 - [Google Photos](https://photos.google.com) - Manage and sync photos with powerful search and cloud backup. 🤖 🍎
+- [TwinKO](https://twinko.vercel.app) - Finds near-duplicate photos on your device, lets you keep the best shots, and moves the rest to the trash, with no account or internet access. 🤖 [🟢](https://github.com/Dhia-dbh/twinko)
 
 ## Remote Access
 

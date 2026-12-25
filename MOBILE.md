@@ -174,6 +174,7 @@
 - [CX File Explorer](https://cxfileexplorer.com) - Clean interface for managing files and transferring them to cloud or network storage. 🤖
 - [File Manager+](https://play.google.com/store/apps/details?id=com.alphainventor.filemanager) - Lightweight file manager with support for cloud storage and FTP. 🤖
 - [FileApp](https://www.digidna.net/fileapp) - File manager to organize and transfer files between devices. 🍎
+- [PixeDrop](https://pixedrop.com/) - Scan animated QR codes to receive files up to 1 MB from a computer without a network connection. 🍎
 
 ### Sync and Clone
 

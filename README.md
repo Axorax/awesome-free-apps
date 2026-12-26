@@ -848,6 +848,7 @@
 - [Snipaste](https://snipaste.com) - Free, Customizable, Portable snipping tool.
 - [Keyty](https://keyty.app) - Keyboard and mouse visualizer that displays your keystrokes and clicks in real time for demos, recordings, and livestreams. 🍎 [🟢](https://github.com/keytyapp/Keyty)
 - [capkiku](https://capkiku.com) - Turn a selected screen region into editable Markdown with on-device Apple Vision OCR. 🍎
+- [松鼠截图 F6 (F6 Screenshot)](https://f6.lowpower.me/) - Free screenshot tool with arrow and text annotation, pattern overlays to hide private details, and multi-select copy from screenshot history. 🍎
 
 ### Space Visualizer
 

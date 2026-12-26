@@ -670,6 +670,7 @@
 - [SMPlayer](https://sourceforge.net/projects/smplayer) - Media player with the ability to remember playback settings and support for various video formats. 🪟 🍎 🐧
 - [Videotape](https://usuaia.com/videotape) - Simple and minimalist video player for quick playback of local video files. 🪟
 - [VLC Media Player](https://videolan.org/vlc) - Media player supporting almost all video formats. 🪟 🍎 🐧 🟢
+- [StreamBridge for Plex](https://streambridgeforplex.com/) - Native macOS app that brings Stremio catalogs and your Plex Watchlist into Plex through your own debrid account, with no Zurg, rclone, or Docker and about 25 MB of disk per film. Free version with no time limit; optional Pro ($39 once) adds synced dual-language subtitles, Letterboxd watchlist, and iPhone Remote. 🍎
 
 ### Video Streaming and Recording
 

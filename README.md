@@ -684,6 +684,7 @@
 - [GPU Screen Recorder](https://flathub.org/apps/com.dec05eba.gpu_screen_recorder) - Shadowplay-like screen recorder that is fast. 🐧
 - [Shadowplay](https://www.nvidia.com/en-ph/geforce/geforce-experience/shadowplay) - Record gameplay videos, screenshots, and livestreams. 🪟
 - [ScreenToGif](https://www.screentogif.com) - Record, edit, and create animated GIFs from your screen. 🪟 [🟢](https://github.com/NickeManarin/ScreenToGif)
+- [Oralo](https://oralo.fun) - AI teleprompter that follows your voice on-device, with a floating prompt window near the camera. 🍎 [🟢](https://github.com/CH563/oralo)
 
 ### Video Converters and Compressors
 

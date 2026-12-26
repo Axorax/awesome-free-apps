@@ -488,6 +488,7 @@
 - [Transmission](https://transmissionbt.com) - Lightweight BitTorrent client with native desktop, daemon, and web interfaces. 🪟 🍎 🐧 [🟢](https://github.com/transmission/transmission)
 - [FluxDown](https://fluxdown.zerx.dev) - Multi-protocol download manager with IDM-style dynamic segmentation, covering HTTP, FTP, BitTorrent, eD2K, HLS and DASH. 🪟 🍎 🐧 [🟢](https://github.com/zerx-lab/FluxDown)
 - [Arroxy](https://orionus.dev/arroxy/) - Video and audio downloader built on yt-dlp for YouTube and other supported sites, with playlist, channel, subtitle and SponsorBlock support. 🪟 🍎 🐧 [🟢](https://github.com/antonio-orionus/Arroxy)
+- [Swath](https://github.com/faisalsk0852/swath) - Up to 32 connections per file, takes over browser downloads, resumes after a restart, sorts files into folders, and has a speed limit that can follow the clock. 🪟 🍎 [🟢](https://github.com/faisalsk0852/swath)
 
 ## Games
 

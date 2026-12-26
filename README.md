@@ -719,6 +719,7 @@
 - [v2rayN](https://github.com/2dust/v2rayN) - Open source GUI for Xray and Sing-box. 🪟 🍎 🐧 🟢
 - [WireGuard](https://wireguard.com) - Fast, secure VPN protocol designed for simplicity. 🪟 🍎 🐧 [🟢](https://www.wireguard.com/repositories)
 - [Tailscale](https://tailscale.com) - Mesh VPN client for secure private networks using WireGuard. 🪟 🍎 🐧
+- [VPN Builder](https://nikitea.github.io/vpn-builder/en/) - Set up a personal VPN and import a QR code on a phone using Cloudflare and Gcore accounts, subject to provider permissions and quotas. 🪟 🍎 🐧 [🟢](https://github.com/NikiTea/vpn-builder)
 
 ## Utility
 

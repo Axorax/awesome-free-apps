@@ -96,6 +96,7 @@
 - [Dolby On](https://www.dolby.com/apps/dolby-on) - Enhances audio recordings with noise reduction and spatial sound effects. 🤖 🍎
 - [Otter](https://otter.ai) - Transcribes audio in real-time while recording. 🤖 🍎
 - [ShizuCallRecorder](https://github.com/kitsumed/ShizuCallRecorder) - Empowers ADB through Shizuku to record phone calls on non-rooted device. 🤖 🟢
+- [兔子桃桃 (Taotao)](https://lowpower.me/watch-recorder/) - Voice recorder for Apple Watch that syncs recordings to the paired iPhone for playback and sharing, with an optional free Mac companion preview for offline transcription. 🍎
 
 ### DJ Software
 

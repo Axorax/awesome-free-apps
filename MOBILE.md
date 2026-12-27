@@ -310,6 +310,7 @@
 - [Fossify Gallery](https://www.fossify.org/apps/gallery) - Privacy-focused photo and video gallery with editing, metadata removal, and protected folders. 🤖 [🟢](https://github.com/FossifyOrg/Gallery)
 - [A+ Gallery](https://play.google.com/store/apps/details?id=com.atomicadd.filedir) - Organize and view photos by date, location, and albums. 🤖
 - [Google Photos](https://photos.google.com) - Manage and sync photos with powerful search and cloud backup. 🤖 🍎
+- [Lumen](https://apps.apple.com/app/id6846737192) - Finds duplicate, similar and blurry photos, fixes wrong photo dates, and cleans up screenshots and receipts. 🍎
 
 ## Remote Access
 

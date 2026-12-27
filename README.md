@@ -835,6 +835,8 @@
 - [PureMac](https://github.com/momenbasel/PureMac) - macOS app manager and system cleaner for uninstalling apps, removing orphaned files, and cleaning caches. 🍎 🟢
 - [Dusty](https://github.com/yagcioglutoprak/dusty) - macOS menu bar cleaner for reclaiming space from safe caches, logs, and developer artifacts. 🍎 🟢
 
+- [Papack](https://papack.31tu.com) - Move Mac apps and their data to an external drive, and clean up caches and orphaned files, in 14 languages. 🍎 [🟢](https://github.com/SSStingg/Papack)
+
 ### Screenshot
 
 - [ShareX](https://getsharex.com) - Powerful screenshot and screen recording tool with advanced editing options. 🪟 🟢 ⭐

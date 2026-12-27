@@ -652,6 +652,7 @@
 - [Olive Video Editor](https://olivevideoeditor.org) - Non-linear video editor with powerful features and an intuitive interface. 🪟 🍎 🐧 [🟢](https://github.com/olive-editor/olive)
 - [Avidemux](https://avidemux.sourceforge.net) - Video editor designed for simple cutting, filtering and encoding tasks. 🪟 🍎 🐧 [🟢](https://github.com/mean00/avidemux2)
 - [lossless-cut](https://losslesscut.app) - Swiss army knife of lossless video/audio editing. 🪟 🍎 🐧 [🟢](https://github.com/mifi/lossless-cut)
+- [Kinoklip](https://github.com/SeniorMatt/kinoklip) - DaVinci Resolve-style video editor with Edit, Color, Compositing and Audio pages, GPU accelerated, with H.264/H.265 for free. 🪟 🍎 🐧 [🟢](https://github.com/SeniorMatt/kinoklip)
 
 ### Video Players
 

@@ -113,9 +113,10 @@
 
 - [BandLab](https://www.bandlab.com) - Free DAW for recording, mixing, and mastering music with cloud collaboration. 🤖 🍎
 - [FL Studio Mobile](https://www.image-line.com/fl-studio-mobile) - Portable DAW with a full suite of audio editing tools. 🤖 🍎
-- [StoreScore](https://github.com/office212/StoreScore) - Free, open-source royalty-free background-music engine that composes original music on-device, offline, with no account or subscription. 🤖 🟢
 - [n-Track Studio](https://ntrack.com) - Multitrack recording app with built-in effects and automation. 🤖 🍎
 
+
+- [StoreScore](https://github.com/office212/StoreScore) - Free, open-source royalty-free background-music engine that composes original music on-device, offline, with no account or subscription. 🤖 🟢
 
 ## Browsers
 
@@ -323,11 +324,12 @@
 
 ### Video Editors
 
-- [NovaCut](https://github.com/office212/NovaCut) - Free, open-source video editor with a multi-track timeline, text layers, beat-synced Magic Edit and on-device export; no watermark, account or upload. 🤖 🟢
 - [Kinemaster](https://www.kinemaster.com) - Professional video editing app with multi-layer support and effects. 🤖 🍎
 - [InShot](https://inshot.com) - Video editor with trimming, filters, and easy sharing options. 🤖 🍎
 - [VivaVideo](https://www.quvideo.com) - Simple video editing app with a variety of templates and effects. 🤖 🍎
 - [Adobe Premiere Rush](https://www.adobe.com/products/premiere-rush.html) - Mobile version of Premiere Pro for editing and sharing videos. 🤖 🍎
+
+- [NovaCut](https://github.com/office212/NovaCut) - Free, open-source video editor with a multi-track timeline, text layers, beat-synced Magic Edit and on-device export; no watermark, account or upload. 🤖 🟢
 
 ### Video Players
 

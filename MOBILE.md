@@ -265,6 +265,7 @@
 
 - [BeeCount](https://github.com/TNT-Likely/BeeCount/blob/main/README_EN.md) - Privacy-first cross-platform expense tracker with self-hostable cloud sync (BeeCount Cloud, iCloud, Supabase, WebDAV, S3) and offline-first design. 🤖 🍎
 - [Recurred](https://gozman.space/apps/recurred) - Subscription and recurring payment tracker for iPhone and iPad with local storage and iCloud sync. No account required. 🍎
+- [MileScope](https://apps.apple.com/us/app/milescope/id6841264272) - Automatic mileage log for iPhone that detects drives in the background, sorts trips, and exports PDF or CSV logs. No account required. 🍎
 
 ## Download Managers
 

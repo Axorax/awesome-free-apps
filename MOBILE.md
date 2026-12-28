@@ -156,6 +156,7 @@
 
 - [Nova Launcher](https://novalauncher.com) - Customizable launcher with gestures, themes, and icon packs. 🤖
 - [KWGT Kustom Widget Maker](https://kustom.rocks) - Create personalized widgets for your home screen. 🤖
+- [Mohnish Island](https://github.com/mohnish-ydv/mohnish-island) - Free open source Dynamic Island style live activity pill for Android 9+, with no internet permission. 🤖 🟢
 - [Super Status Bar](https://tombayley.dev) - Modify status bar gestures, indicators, and visuals. 🤖
 - [Icon Themer](https://apps.apple.com/us/app/icon-themer/id1534126062) - Customize app icons for a unique home screen look. 🍎
 

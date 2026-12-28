@@ -108,6 +108,7 @@
 - [Wavosaur](https://www.wavosaur.com) - Simple audio editor for recording, editing, and processing sound. 🪟
 - [echo99](https://www.echo99.app/) - Private call recorder with on-device transcription and speaker labels. 🍎
 - [akou](https://geiserx.github.io/akou/) - Call and meeting recorder with on-device transcription, speaker labels, timestamped notes, and an MCP server for terminal agents. 🍎 [🟢](https://github.com/GeiserX/akou)
+- [Blue Whale Recorder (蓝鲸录音)](https://lowpower.me/projects/lossless-recorder/) - Records only the sound a Mac is playing, without the microphone or screen, and exports lossless ALAC audio, with no virtual audio driver such as BlackHole needed. 🍎 [🟢](https://github.com/359392475-blue-sky/lossless-system-audio-recorder)
 
 ### DJ Software
 

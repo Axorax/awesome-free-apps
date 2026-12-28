@@ -415,6 +415,7 @@
 - [Recurred](https://gozman.space/apps/recurred) - Subscription and recurring payment tracker with local storage and iCloud sync. No account required. 🍎
 - [Posnic](https://www.posnic.com/) - Offline-first POS and billing software for retail shops and restaurants. 🪟 🍎 🐧 [🟢](https://github.com/Posnic/POS)
 - [Tape](https://github.com/Yvsleyen00941/Tape) - Stock ticker in the empty corner beside the macOS Dock. 🍎 [🟢](https://github.com/Yvsleyen00941/Tape)
+- [Noah Edge Crypto Futures Order Kit](https://github.com/noahedgebooks/crypto-futures-order-kit) - Crypto futures orders on Binance or Bybit from your own target weights, with free practice modes. You can lose more than you put in. Not for people who live in South Korea, the US or the UK. 🪟
 
 ## Note Taking
 

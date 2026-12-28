@@ -114,6 +114,7 @@
 - [BandLab](https://www.bandlab.com) - Free DAW for recording, mixing, and mastering music with cloud collaboration. 🤖 🍎
 - [FL Studio Mobile](https://www.image-line.com/fl-studio-mobile) - Portable DAW with a full suite of audio editing tools. 🤖 🍎
 - [n-Track Studio](https://ntrack.com) - Multitrack recording app with built-in effects and automation. 🤖 🍎
+- [LoopLemur](https://looplemur.com) - Hip-hop beat maker with drum pads, own-sound sampling, live effects and a freestyle rap mode, works offline without an account. 🤖
 
 
 ## Browsers

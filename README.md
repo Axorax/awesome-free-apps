@@ -827,6 +827,7 @@
 - [Sigma File Manager](https://github.com/aleksey-hoffman/sigma-file-manager) - Modern file manager with advanced features. 🪟 🐧 [🟢](https://github.com/aleksey-hoffman/sigma-file-manager)
 - [Cyberduck](https://cyberduck.io) - File transfer client for FTP, SFTP, WebDAV, S3, Azure, OneDrive, and other storage services. 🪟 🍎 [🟢](https://github.com/iterate-ch/cyberduck)
 - [Chatda](https://barbellsoft.com/chatda/) - Fast file search by name and by text inside PDF, Word, Excel, PowerPoint and HWPX files, including external drives and network folders. 🪟 🍎
+- [SWizardNeo](https://swizardneo.31tu.com) - Transfer files to Nintendo Switch and install games via MTP, DBIbackend, FTP, and Hekate USB, with 14 languages. 🍎 [🟢](https://github.com/SSStingg/SWizardNeo)
 
 ### Application Management
 

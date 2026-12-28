@@ -635,6 +635,7 @@
 - [wmWebStack](https://webstack.wikimint.com) - Local server stack with one-click live publishing and remote device access. 🪟
 - [Remmina](https://remmina.org) - Remote access screen and file sharing to your desktop. 🐧
 - [RemSupp](https://remsupp.com) - Simple remote desktop. 🪟 🍎 🐧
+- [Mouse2Agent](https://mouse2agent.com/) - Share a keyboard, mouse, clipboard and files across computers on a local network (Linux input requires X11). 🪟 🍎 🐧
 
 ## Video
 

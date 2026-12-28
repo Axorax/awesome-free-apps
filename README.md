@@ -92,6 +92,7 @@
 - [Ambie](https://github.com/jenius-apps/ambie) - Use white noise, nature sounds, & more to boost your productivity. 🪟 🟢
 - [BlackHole](https://github.com/ExistentialAudio/BlackHole) - Virtual audio loopback driver for routing audio between macOS applications. 🍎 🟢
 - [BluetoothHandsFreeToggle](https://github.com/Avazbek22/BluetoothHandsFreeToggle) - Fixes Bluetooth headsets stuck in low-quality Hands-Free mode. 🪟 [🟢](https://github.com/Avazbek22/BluetoothHandsFreeToggle)
+- [MicDrop](https://maskarauder.com/micdrop/) - Stream PC audio to Android or iPhone over Wi-Fi. Free host and Android dev APK, paid store apps. Experimental on macOS and Linux. 🪟 🍎 🐧 [🟢](https://github.com/maskarauder/MicDrop)
 
 ### Audio Players
 

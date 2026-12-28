@@ -639,6 +639,7 @@
 ## Video
 
 - [FreeTube](https://freetubeapp.io) - Private YouTube client with no ads. 🪟 🍎 🐧
+- [Phosphene](https://phosphene.video) - Offline Apple Silicon studio for AI video with sound, multi-layer photo editing, 24-language speech, and music generation via Apple MLX. 🍎 [🟢](https://github.com/mrbizarro/Phosphene)
 
 ### Video Editors
 

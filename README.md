@@ -236,6 +236,7 @@
 - [Variety](https://github.com/varietywalls/variety) - Wallpaper changer with features for downloading and managing wallpapers. 🐧 🟢
 - [WinDynamicDesktop](https://github.com/t1m0thyj/WinDynamicDesktop) - Port of macOS Mojave Dynamic Desktop feature to Windows. 🪟 🟢
 - [Sucrose](https://github.com/Taiizor/Sucrose) - Versatile wallpaper engine bringing life to your desktop with a wide range of interactive themes. 🪟 🟢
+- [Voltura Worlds](https://worlds.voltura.se/) - Animated wallpapers for Windows 11 with a different scene on each monitor and optional effects that react to audio. 🪟 [🟢](https://github.com/voltura/voltura-worlds)
 
 ## Data Management
 

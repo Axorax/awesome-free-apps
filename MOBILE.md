@@ -228,6 +228,7 @@
 - [Kobo Books](https://www.kobo.com) - Read eBooks and audiobooks with an integrated store. 🤖 🍎
 - [Lithium](https://play.google.com/store/apps/details?id=com.faultexception.reader) - Lightweight and ad-free eBook reader for EPUB files. 🤖
 - [Apple Books](https://www.apple.com/apple-books) - Manage and read eBooks with built-in audiobook features. 🍎
+- [Lector](https://lector.page) - Ad-free offline EPUB, PDF, and FB2 e-book and audiobook reader with local voices and word-by-word highlighting. 🤖
 
 ### PDF Tools
 

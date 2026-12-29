@@ -316,6 +316,7 @@
 - [Proxyman](https://proxyman.io) - Modern HTTP proxy with an intuitive UI. 🍎
 - [Sniffnet](https://sniffnet.net) - Tool for monitoring and analyzing network traffic. 🪟 🍎 🐧 [🟢](https://github.com/GyulyVGC/sniffnet)
 - [DevPeek](https://devpeek.ypgao.com) - HTTP(S) debugging proxy with mock, automatic parameter decryption, and request replay. 🪟 🍎
+- [NetSpeed Monitor](https://github.com/veerahulverma/NetSpeedMonitor) - Live upload and download speed on the taskbar, with a speed test for each connection and automatic switching. 🪟 [🟢](https://github.com/veerahulverma/NetSpeedMonitor)
 
 ### Game Engines
 

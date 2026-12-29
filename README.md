@@ -834,6 +834,7 @@
 - [Revo Uninstaller](https://www.revouninstaller.com/revo-uninstaller-free-download) - Advanced uninstaller to remove programs and residual files with free tier. 🪟
 - [PureMac](https://github.com/momenbasel/PureMac) - macOS app manager and system cleaner for uninstalling apps, removing orphaned files, and cleaning caches. 🍎 🟢
 - [Dusty](https://github.com/yagcioglutoprak/dusty) - macOS menu bar cleaner for reclaiming space from safe caches, logs, and developer artifacts. 🍎 🟢
+- [OpenPCManager](https://openpcmanager.com) - Offline-first Windows 10/11 PC manager with safe cleanup, disk space analysis, startup control, and hardware health monitoring. 🪟 [🟢](https://github.com/web-casa/openPCManager)
 
 ### Screenshot
 

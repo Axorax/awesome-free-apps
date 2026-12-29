@@ -389,6 +389,7 @@
 - [Sigil](https://sigil-ebook.com) - EPUB editor. 🪟 🍎 🐧 [🟢](https://github.com/Sigil-Ebook/Sigil)
 - [Simple Comic](https://apps.apple.com/us/app/simple-comic/id1497435571?mt=12) - Reader for PDF, CBZ, and CBR formats. 🍎
 - [KOReader](https://koreader.rocks) - KOReader is a document viewer for E Ink devices. 🐧 [🟢](https://github.com/koreader/koreader)
+- [Voltura Books](https://books.voltura.se/) - Browse and preview books in Windows and send selected files to a Kindle from the File Explorer context menu. 🪟 [🟢](https://github.com/voltura/voltura-books)
 
 ### PDF Tools
 

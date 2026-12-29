@@ -858,6 +858,7 @@
 - [JDiskReport](https://www.jgoodies.com/freeware/jdiskreport) - Tool for visualizing disk usage with a variety of charts and graphs. 🪟 🐧
 - [SpaceSniffer](http://www.uderzo.it/main_products/space_sniffer) - Identify large files and folders with an intuitive tree map. 🪟
 - [TreeSize Free](https://jam-software.com/treesize_free) - Visualizes disk space usage in a tree-like structure for easy file management. 🪟
+- [SocketSweep](https://vishnusrivatsava.github.io/SocketSweep/) - Fast Android storage analyzer over USB/ADB with treemap, duplicate finder, and two-way file transfers. 🪟 🍎 🐧 [🟢](https://github.com/VishnuSrivatsava/SocketSweep)
 
 ### Trackpad
 

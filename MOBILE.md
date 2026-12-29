@@ -253,6 +253,7 @@
 ## Education
 
 - [LearnClash](https://learnclash.com) - Competitive learning app with 1v1 quiz duels on any topic, skill-based matchmaking and built-in spaced repetition. Free daily duels, no ads. 🤖 🍎
+- [Fun Physics Lab](https://play.google.com/store/apps/details?id=com.daeilsattic.physicslab) - Storybook 2D physics sandbox with 16 drawing tools, 120 goal-based labs and a daily experiment. Free, offline, no account. 🤖 🍎
 
 ## Text Editors
 

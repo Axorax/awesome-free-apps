@@ -92,6 +92,7 @@
 - [Ambie](https://github.com/jenius-apps/ambie) - Use white noise, nature sounds, & more to boost your productivity. 🪟 🟢
 - [BlackHole](https://github.com/ExistentialAudio/BlackHole) - Virtual audio loopback driver for routing audio between macOS applications. 🍎 🟢
 - [BluetoothHandsFreeToggle](https://github.com/Avazbek22/BluetoothHandsFreeToggle) - Fixes Bluetooth headsets stuck in low-quality Hands-Free mode. 🪟 [🟢](https://github.com/Avazbek22/BluetoothHandsFreeToggle)
+- [Lyrimuse](https://yudaotor.github.io/lyrimuse) - Synced lyrics for Apple Music, Spotify and other players, with translation and romanization. 🍎 [🟢](https://github.com/Yudaotor/lyrimuse)
 
 ### Audio Players
 

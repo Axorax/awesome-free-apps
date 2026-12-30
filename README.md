@@ -100,6 +100,7 @@
 - [Karafun](https://karafun.com) - Collection of karaoke songs across multiple genres. Play your own CDG files or use downloads from YouTube. 🪟
 - [MusicBee](https://getmusicbee.com) - Feature-rich music player and manager. 🪟
 - [Strawberry Music Player](https://strawberrymusicplayer.org) - Music player for organizing and playing your audio collection. 🪟 🍎 🐧
+- [Zenith Player](https://zenithplayer.me) - YouTube Music player with synced lyrics and karaoke that also plays local files and Plex, Jellyfin or Navidrome servers. 🪟 🍎 🐧 [🟢](https://github.com/tonieninja/zenith-player)
 
 ### Audio Recording
 

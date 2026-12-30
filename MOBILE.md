@@ -253,6 +253,7 @@
 ## Education
 
 - [LearnClash](https://learnclash.com) - Competitive learning app with 1v1 quiz duels on any topic, skill-based matchmaking and built-in spaced repetition. Free daily duels, no ads. 🤖 🍎
+- [Wondertrail](https://github.com/theihtishaam/Wondertrail) - Offline maths and handwriting games with a number race and separate progress for up to six players on one device. 🤖 [🟢](https://github.com/theihtishaam/Wondertrail)
 
 ## Text Editors
 

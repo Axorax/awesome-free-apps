@@ -133,6 +133,7 @@
 - [Telegram](https://telegram.org) - Cloud-based messaging with large group support and file sharing. 🤖 🍎
 - [WhatsApp](https://www.whatsapp.com) - End-to-end encrypted messaging with voice and video calls. 🤖 🍎
 - [Element](https://element.io) - Secure messaging with Matrix protocol and decentralized features. 🤖 🍎 🟢
+- [Commune Chat](https://communechat.app) - Place-based NYC map messenger with live 24-hour proximity chat rooms within 75 meters and zero user profiles. 🍎
 
 ### Email Clients
 

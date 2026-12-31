@@ -415,6 +415,8 @@
 - [Recurred](https://gozman.space/apps/recurred) - Subscription and recurring payment tracker with local storage and iCloud sync. No account required. 🍎
 - [Posnic](https://www.posnic.com/) - Offline-first POS and billing software for retail shops and restaurants. 🪟 🍎 🐧 [🟢](https://github.com/Posnic/POS)
 - [Tape](https://github.com/Yvsleyen00941/Tape) - Stock ticker in the empty corner beside the macOS Dock. 🍎 [🟢](https://github.com/Yvsleyen00941/Tape)
+- [Amazon VAT Auditor](https://amazon-vat.metamirror.club/) - Cross-border EU/UK VAT invoice auditor, § 14 UStG E-Rechnung & ZUGFeRD preflight CLI, and seller follow-up Chrome extension with 99 release assets. 🪟 🍎 🐧 [🟢](https://github.com/ldc861117/amazon-vat-auditor-site)
+- [Coupang Tax Reconciler](https://coupang.metamirror.club/) - Korean Coupang order & settlement tax reconciler CLI and Chrome extension for Hometax VAT filing with split-shipment deduplication and 99 release assets. 🪟 🍎 🐧 [🟢](https://github.com/ldc861117/coupang-reconciler-site)
 
 ## Note Taking
 

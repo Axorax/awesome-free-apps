@@ -696,6 +696,7 @@
 - [XMedia Recode](https://xmedia-recode.de/en) - Multi-format converter with advanced video editing features. 🪟
 - [VidCoder](https://vidcoder.net) - User-friendly HandBrake-based transcoder with batch processing. 🪟 🍎 🟢
 - [Adapter](https://macroplant.com/adapter/video-converter) - Media converter app for video, audio, and images on Mac and Windows. 🪟 🍎
+- [AudioGrab](https://github.com/Yang-YTY123/audiograb-video-audio-extractor) - Extracts 192 kbps MP3 audio from videos with batch processing and an optional trim-before-extract editor. 🪟 [🟢](https://github.com/Yang-YTY123/audiograb-video-audio-extractor)
 
 ## VPN and Proxy Tools
 

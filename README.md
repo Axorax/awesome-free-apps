@@ -635,6 +635,7 @@
 - [wmWebStack](https://webstack.wikimint.com) - Local server stack with one-click live publishing and remote device access. 🪟
 - [Remmina](https://remmina.org) - Remote access screen and file sharing to your desktop. 🐧
 - [RemSupp](https://remsupp.com) - Simple remote desktop. 🪟 🍎 🐧
+- [DeskInvite](https://deskinvite.com/en/) - Remote support where the person being helped approves each session on screen, with no account needed. 🪟 🍎
 
 ## Video
 

@@ -249,6 +249,7 @@
 - [不拖 (Butuo)](https://apps.apple.com/app/id6761042128) - Minimalist to-do app with local-only storage. No account, no server, no sync. Free. 🍎
 - [Notely Voice](https://github.com/tosinonikute/NotelyVoice) - 100% private notes and free AI voice-to-text transcription. [🟢](https://github.com/tosinonikute/NotelyVoice)
 - [DailyVox](https://getdailyvox.com) - Free AI voice diary with on-device transcription, mood tracking, and Digital Twin. No cloud, no accounts. 🍎 [🟢](https://github.com/intrepidkarthi/dailyvox)
+- [OmniVault](https://webtools-dotcom.github.io/OmniVault/) - Local-first notes, links, screenshots and files in nested folders, synced with a Windows PC over your own Wi-Fi without an account. 🤖 [🟢](https://github.com/webtools-dotcom/OmniVault)
 
 ## Education
 

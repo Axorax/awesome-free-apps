@@ -253,6 +253,7 @@
 ## Education
 
 - [LearnClash](https://learnclash.com) - Competitive learning app with 1v1 quiz duels on any topic, skill-based matchmaking and built-in spaced repetition. Free daily duels, no ads. 🤖 🍎
+- [VocalSpark](https://vocalspark.app) - Real-time vocal pitch detector, 30-second vocal range test, and guided daily singing drills with on-screen pitch feedback. 🤖 🍎
 
 ## Text Editors
 

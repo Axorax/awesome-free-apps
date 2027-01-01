@@ -228,6 +228,7 @@
 - [Kobo Books](https://www.kobo.com) - Read eBooks and audiobooks with an integrated store. 🤖 🍎
 - [Lithium](https://play.google.com/store/apps/details?id=com.faultexception.reader) - Lightweight and ad-free eBook reader for EPUB files. 🤖
 - [Apple Books](https://www.apple.com/apple-books) - Manage and read eBooks with built-in audiobook features. 🍎
+- [iReader](https://mini-page.github.io/iReader/) - Offline speed-reading app with smart RSVP, Bionic Reading, 2-column PDF reflow, 17 document formats, TTS, and optional BYOK AI. 🤖 [🟢](https://github.com/mini-page/iReader)
 
 ### PDF Tools
 

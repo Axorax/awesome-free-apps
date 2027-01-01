@@ -509,7 +509,7 @@
 - [ProtonUp-Qt](https://davidotek.github.io/protonup-qt) - Tool for managing Proton/Wine compatibility. 🐧 [🟢](https://github.com/DavidoTek/ProtonUp-Qt)
 - [Porting Kit](https://portingkit.com) - Install Windows games on Mac. 🍎
 - [Ubisoft Connect](https://ubisoftconnect.com) - Game launcher for Ubisoft titles. 🪟 🍎
-- [Keypad Era](https://xianliflc.github.io/java_port_games/) - Unofficial HD remaster ports of old Java (J2ME) phone games, playable in the browser, with desktop downloads for two games. More languages are planned. 🪟 🍎 🐧
+- [Keypad Era](https://xianliflc.github.io/java_port_games/) - Unofficial HD remaster ports of old Java (J2ME) phone games, with downloads for two finished games and online play. More languages are planned. 🪟 🍎 🐧
 
 ### Cloud Gaming
 

@@ -253,6 +253,8 @@
 ## Education
 
 - [LearnClash](https://learnclash.com) - Competitive learning app with 1v1 quiz duels on any topic, skill-based matchmaking and built-in spaced repetition. Free daily duels, no ads. 🤖 🍎
+- [Mathcamp](https://mathcamp.app/) - Offline math practice with hints, worked examples, spaced repetition and short review sessions, from foundations to college courses. 🍎
+- [Podvast](https://podvast.app/) - A new form of AI podcast listening for accelerated learning, with short audio briefings on AI, science and world affairs, linked sources and recall checks. 🍎
 
 ## Text Editors
 
@@ -371,6 +373,11 @@
 ## Sports
 
 - [Matchday Passport](https://apps.apple.com/us/app/matchday-passport/id6792546917) - Turn every football match you attend into a collectible passport stamp, with photos, video and a feed of fellow fans. No ads and no tracking. 🍎
+
+## Games
+
+- [Duobingo](https://www.duobingo.app/) - Free bingo for two on iPhone and iPad. Team up or compete with a friend online, share one screen, or play offline with Seven, an AI partner. 🍎
+- [PlayEagle](https://www.playeagle.app/) - Coastal golf for iPhone and iPad, with carry, spin and wind on 25 three-hole courses above the sea. Play offline, no account, no subscription. 🍎
 
 ## Utility
 

@@ -373,6 +373,7 @@
 - [Google Workspace](https://workspace.google.com) - Cloud-based suite for document collaboration. 🪟 🍎 🐧
 - [OnlyOffice](https://onlyoffice.com) - Office suite with collaboration features. 🪟 🍎 🐧 🟢
 - [WPS Office](https://wps.com) - Lightweight office suite compatible with MS file formats. 🪟 🍎 🐧
+- [OmniDoc](https://omnidoc.top) - Offline cross-platform office suite (documents, spreadsheets, slides, PDF editor) with built-in layout-preserving document translation across 259 languages and 22 formats. 🪟 🍎 🐧
 
 
 ### E-book

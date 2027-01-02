@@ -696,6 +696,7 @@
 - [XMedia Recode](https://xmedia-recode.de/en) - Multi-format converter with advanced video editing features. 🪟
 - [VidCoder](https://vidcoder.net) - User-friendly HandBrake-based transcoder with batch processing. 🪟 🍎 🟢
 - [Adapter](https://macroplant.com/adapter/video-converter) - Media converter app for video, audio, and images on Mac and Windows. 🪟 🍎
+- [ThatOneDisc](https://thatonedisc.lunarwerx.com) - Zero-touch Windows CD, DVD, and Blu-ray ripper and archiver in Rust that rescues scratched discs, rips CDs to FLAC, merges multi-disc audiobooks to chaptered M4A, and extracts MKV/ISO with a CLI and MCP server. 🪟
 
 ## VPN and Proxy Tools
 

@@ -375,7 +375,7 @@
 ## Utility
 
 - [AI Dictation](https://aidictation.com) - Voice-to-text through an iOS keyboard or Android floating microphone, with offline recognition on supported devices and optional cloud transcription and cleanup. 🤖 🍎 [🟢](https://github.com/writingmate/aidictation)
-- [Quock](https://apps.apple.com/app/quock/id6785608333) - Chat with Ollama Cloud models from your iPhone, with streaming replies, saved conversations and photo and PDF attachments. 🍎 [🟢](https://github.com/matteocelani/quock)
+- [Quock](https://apps.apple.com/app/quock/id6785608333) - Private, open-source AI app for iPhone, iPad and Mac: small models run on the device, offline and with no account, or use Ollama Cloud for bigger ones. Chat history stays on the device. 🍎 [🟢](https://github.com/matteocelani/quock)
 
 ### Clipboard Management
 

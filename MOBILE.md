@@ -317,6 +317,7 @@
 - [AnyDesk](https://anydesk.com) - Fast remote desktop app with low latency. 🤖 🍎
 - [Chrome Remote Desktop](https://remotedesktop.google.com) - Securely access your desktop from mobile. 🤖 🍎
 - [Splashtop Personal](https://www.splashtop.com/personal) - Stream your desktop to mobile devices with high quality. 🤖 🍎
+- [TapDesk](https://play.google.com/store/apps/details?id=cn.mailezhi.mactap) - Local-first wireless trackpad, single-window remote Mac and Windows control, and AI coding agent cockpit with zero-knowledge E2EE over LAN, Tailscale, or MIT self-hosted relay. 🤖
 
 ## Video
 
